@@ -1,6 +1,6 @@
 # 20 · Copyright, Ethics & Accessibility
 
-> Not legal advice. Rules that keep accounts alive.
+> ⚠️ **NOT LEGAL ADVICE.** This guide is creator-consensus risk reduction, last verified January 2027. Copyright/likeness law and platform AI-labelling policies change — check current policy pages (Instagram Help, TikTok Support, YouTube Help) before commercial use, and consult a lawyer for anything that makes money.
 
 ## AI likeness rules
 

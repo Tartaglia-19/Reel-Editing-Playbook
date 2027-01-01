@@ -15,6 +15,16 @@
 
 </div>
 
+> **Reel editing playbook for Instagram Reels, TikTok and YouTube Shorts** — beat sync, captions, FFmpeg recipes, AI video generation, retention psychology. Written so a human can learn it and an AI agent can execute it.
+
+## 🧭 Pick your route (don't read all 21)
+
+| You are | Read only |
+|---|---|
+| **Human beginner** | [01 Beat Sync](docs/01-beat-sync-and-pacing.md) → [05 Captions](docs/05-captions.md) → [11 Cheat Sheet](docs/11-cheat-sheet.md) |
+| **Mobile editor** | [21 Mobile](docs/21-mobile-before-after-pipeline.md) → [19 Audio & Platforms](docs/19-audio-and-platforms.md) → [03 Transitions](docs/03-transitions-and-effects.md) → [04 Colour](docs/04-colour-grading.md) |
+| **AI agent** | [AGENTS.md](AGENTS.md) only, then run [`scripts/`](scripts/) — beat_detect, caption_burn, qa_check |
+
 > **No fluff.** Every rule here exists because breaking it made a video worse. Distilled from open-source agent skills on GitHub, editor communities on Reddit, and real production workflows — into one practical, copy-paste-ready playbook.
 
 <div align="center">
@@ -105,6 +115,18 @@
 | 9 | **Text lives in the safe zone** (270px top, 340px bottom). | Text under platform UI | Unreadable when it matters |
 | 10 | **End where you began.** | Dead final 2 seconds | No loop, no rewatch boost |
 
+## 🌳 Decision tree — which technique when
+
+```
+What are you editing?
+├─ Talking head / voiceover → hard cuts + emphasis zoom + karaoke captions. NO whip pans, NO glow.
+├─ Montage / music edit    → beat cuts + whip/flash sparingly (guide 03) + grade by emotion.
+├─ AI-generated clips      → stills first, one motion per clip, cut before drift (guide 06).
+├─ One photo, needs motion → 2.5D parallax / dolly zoom (guide 08).
+└─ Long footage, find gold → highlight extraction (guide 10), then treat as montage.
+Priority when rules clash: hook > intelligibility (captions/audio) > rhythm > effects.
+```
+
 ## 🚩 Red Flags — What Gets You Suppressed
 
 - Other-platform watermarks baked into the file
@@ -154,3 +176,14 @@ All techniques are described in our own words. Check each project's license befo
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b1a1a,50:3d0c0c,100:0d0d0d&height=140&section=footer&animation=fadeIn" width="100%" alt="Footer"/>
 
 </div>
+
+
+---
+
+## 🔢 Numbers, sources, verification
+
+Platform numbers (safe zones 270/340px, -14 LUFS Reels/Shorts, -16 LUFS TikTok, caption limits) are **creator consensus, last verified: January 2027** against platform UI and editor-community measurements. Platforms change UI roughly quarterly — re-verify safe zones in-app before a big campaign. Retention/share benchmarks are labelled with sample context in [Guide 15](docs/15-data-benchmarks.md); treat them as directional, not guarantees.
+
+## ⚖️ Disclaimer
+
+[Guide 20](docs/20-copyright-ethics-accessibility.md) is **not legal advice**. Copyright, likeness and AI-labelling rules change; check the current platform policies ([Instagram](https://help.instagram.com/), [TikTok](https://support.tiktok.com/), [YouTube](https://support.google.com/youtube/)) and get a lawyer for commercial work.
