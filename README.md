@@ -100,6 +100,7 @@
 | 21 | [**Mobile, Before/After & Pipeline**](docs/21-mobile-before-after-pipeline.md) | CapCut/InShot translation, full 30s test pipeline |
 | 22 | [**Motion Easing**](docs/22-motion-easing.md) | Exact cubic-bezier curves, durations, overshoot & stagger numbers |
 | 23 | [**Edits App + Trends**](docs/23-edits-app-and-trends.md) | Edits app steps, trending audio/effects/transitions Jan 2027 |
+| 24 | [**Visual Mastery Curriculum**](docs/24-visual-mastery-curriculum.md) | 17-part filmmaking curriculum, honest gap assessment, staged module plan |
 
 ---
 
