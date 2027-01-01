@@ -16,6 +16,7 @@ paid account is listed as a limit, not a promise.
 | Text-to-speech | Piper TTS | Fully local voices. Fine for drafts and timing; not a replacement for expressive narration or voice cloning. |
 | Light image upscale | OpenCV dnn_superres (FSRCNN x2) | Fast and mild. Pin OpenCV 4.x — the classic .pb super-resolution models break on OpenCV 5.x. |
 | Frame interpolation | FFmpeg `minterpolate` | Motion-compensated, no model. Works on gentle motion; artefacts on fast occlusion. |
+| Audio separation | Demucs (htdemucs, CPU) | Vocals/instrumental stems for mashups and clean dialogue. Slow on CPU; use short clips. |
 | Edit/render core | FFmpeg | Cuts, captions, grade, loudness normalisation, beat sync. |
 
 ## Workflow rules learned
@@ -49,5 +50,6 @@ paid account is listed as a limit, not a promise.
 Installed and smoke-tested 2027-01-01 on the machine class above:
 Blender Cycles still, rembg cutout, depth map, word-timestamp
 transcription, Piper voice, FSRCNN upscale, minterpolate clip.
-Audio source separation (Demucs CPU) pending verification at time of
-writing.
+Audio source separation (Demucs htdemucs CPU) verified: vocals +
+instrumental stems, roughly 6 seconds of compute per second of audio
+on 4 cores — short clips fine, full songs are a coffee break.
