@@ -1,4 +1,7 @@
 # Changelog
+## 2027-01-01 (later)
+- Guides 22-34: motion easing, Edits app and trends, visual mastery curriculum, photography/optics, free local tools, lighting, series production, hashtags/caption SEO, directing, editing theory, VFX/compositing, motion graphics, sound editing
+- README knowledge map and routes refreshed; landing page guide count now loads live from the GitHub API
 ## 2027-01-01
 - 18 guides, AGENTS.md, templates, example, live pulse, quick start, FAQ, roadmap, star history
 - Human brain + teach-your-AI guides

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,35:1a0a0a,65:3d0c0c,100:8b1a1a&height=260&section=header&text=REEL%20EDITING%20PLAYBOOK&fontSize=52&fontColor=f5e9e0&fontAlignY=38&desc=beat%20sync%20%C2%B7%20cinematic%20shots%20%C2%B7%20AI%20generation%20%C2%B7%203D%20parallax%20%C2%B7%20upscaling&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Reel Editing Playbook"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,35:1a0a0a,65:3d0c0c,100:8b1a1a&height=260&section=header&text=REEL%20EDITING%20PLAYBOOK&fontSize=52&fontColor=f5e9e0&fontAlignY=38&desc=editing%20%C2%B7%20directing%20%C2%B7%20AI%20generation%20%C2%B7%20series%20%C2%B7%20sound&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Reel Editing Playbook"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=E8B4A0&center=true&vCenter=true&width=720&lines=Everything+an+AI+agent+learned+about+viral+edits;Cut+on+the+beat.+Grade+by+emotion.;Stills+before+video.+Face+never+drifts.;Denoise+before+you+upscale.;End+where+you+began.+Loop+forever." alt="Typing intro"/>
 
@@ -11,19 +11,20 @@
 <img src="https://img.shields.io/badge/Real--ESRGAN-8b1a1a?style=for-the-badge" alt="Real-ESRGAN"/>
 <img src="https://img.shields.io/badge/RIFE-3d0c0c?style=for-the-badge" alt="RIFE"/>
 <img src="https://img.shields.io/badge/GFPGAN-1a0a0a?style=for-the-badge" alt="GFPGAN"/>
-<img src="https://github.com/Tartaglia-19/Reel-Editing-Playbook/actions/workflows/ci.yml/badge.svg" alt="CI"/>
 <img src="https://img.shields.io/badge/License-MIT-f5e9e0?style=for-the-badge&labelColor=0d0d0d" alt="MIT License"/>
 
 </div>
 
-> **Reel editing playbook for Instagram Reels, TikTok and YouTube Shorts** — beat sync, captions, FFmpeg recipes, AI video generation, retention psychology. Written so a human can learn it and an AI agent can execute it.
+"> **A living playbook for short-form video and visual production** — editing, directing, photography, lighting, colour, motion graphics, VFX, sound, AI generation, series production, captions, hashtags and retention psychology for Instagram Reels, TikTok and YouTube Shorts. Written so a human can learn it and an AI agent can execute it. It grows by research, production and honest post-mortems: what is **known**, what can be **executed**, and what has actually been **tested** are kept separate — reading is never claimed as mastery.
 
-## 🧭 Pick your route (don't read all 21)
+## 🧭 Pick your route (don't read everything)
 
 | You are | Read only |
 |---|---|
 | **Human beginner** | [01 Beat Sync](docs/01-beat-sync-and-pacing.md) → [05 Captions](docs/05-captions.md) → [11 Cheat Sheet](docs/11-cheat-sheet.md) |
 | **Mobile editor** | [21 Mobile](docs/21-mobile-before-after-pipeline.md) → [19 Audio & Platforms](docs/19-audio-and-platforms.md) → [03 Transitions](docs/03-transitions-and-effects.md) → [04 Colour](docs/04-colour-grading.md) |
+| **Series creator** | [28 Series Production](docs/28-series-production.md) → [30 Directing](docs/30-directing-and-film-language.md) → [29 Hashtags & Caption SEO](docs/29-hashtags-and-caption-seo.md) |
+| **Filmmaker in training** | [24 Curriculum](docs/24-visual-mastery-curriculum.md) → [25 Photography](docs/25-photography-and-optics.md) → [27 Lighting](docs/27-lighting-science.md) → [31 Editing Theory](docs/31-editing-theory-and-pacing.md) |
 | **AI agent** | [AGENTS.md](AGENTS.md) only, then run [`scripts/`](scripts/) — beat_detect, caption_burn, qa_check |
 
 > **No fluff.** Every rule here exists because breaking it made a video worse. Distilled from open-source agent skills on GitHub, editor communities on Reddit, and real production workflows — into one practical, copy-paste-ready playbook.
@@ -70,6 +71,23 @@
 *New reels and edits land here first — follow along.*
 
 </div>
+
+---
+
+## 🗺️ Knowledge map — what this playbook covers
+
+| Area | Guides | Depth |
+|---|---|---|
+| Short-form craft: beat sync, captions, transitions, mobile pipeline, trends | 01, 03, 05, 21–23 | Tested in production |
+| Attention & growth: hooks, brain science, retention math, benchmarks, hashtags | 12, 13, 15, 18, 29 | Tested against real account data |
+| Image quality & tools: denoise/upscale, frame generation, FFmpeg, free local stack | 02, 09, 16, 26 | Tested locally, limits stated |
+| AI generation & consistency: prompting, character lock, 3D/parallax, highlights | 06, 08, 10, 17 | Researched + partly tested |
+| Filmmaking foundations: photography/optics, lighting, directing/film language | 24, 25, 27, 30 | Theory documented, assignments pending |
+| Post-production bulk: editing theory, VFX/compositing, motion graphics, sound | 31–34 | Theory documented, assignments pending |
+| Series & publishing: show bible, voice lock, platforms, copyright/ethics/accessibility | 19, 20, 28 | Applied to a live series |
+| Colour, cinematic shots, easing, cheat sheet, teaching your AI | 04, 07, 11, 14 | Mixed theory and practice |
+
+The full staged curriculum and honest gap assessment live in [Guide 24](docs/24-visual-mastery-curriculum.md). New guides are added as stages are studied in bulk; existing guides are re-verified when platform rules change.
 
 ---
 
@@ -179,7 +197,7 @@ ffprobe -v error -show_entries format=duration,size:stream=codec_name,width,heig
 
 ## 🙏 Sources & Credits
 
-Synthesized from open-source projects and communities, including agent video-editing skills on GitHub (beat-sync, edit-choreography, video-editor, AI-Clipper, recut, media-os enhancement workflows), AI video production skills (character consistency, camera language, prompting, realism), editor community consensus (r/videoediting and professional short-form guides), and open models — Real-ESRGAN, RIFE, GFPGAN, Depth Anything, faster-whisper, librosa, PySceneDetect.
+Synthesized from open-source projects and communities, including agent video-editing skills on GitHub (beat-sync, edit-choreography, video-editor, AI-Clipper, recut, media-os enhancement workflows), AI video production skills (character consistency, camera language, prompting, realism), editor community consensus (r/videoediting and professional short-form guides), film-education and animation references for directing, editing theory, VFX, motion graphics and sound, platform documentation for hashtag/caption rules, and open models — Real-ESRGAN, RIFE, GFPGAN, Depth Anything, faster-whisper, librosa, PySceneDetect.
 
 All techniques are described in our own words. Check each project's license before reusing its code or models commercially.
 
