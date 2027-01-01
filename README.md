@@ -107,6 +107,10 @@
 | 28 | [**Series Production**](docs/28-series-production.md) | Show bible, season arc, cliffhanger chain, voice lock, AI series pipeline, quality gates |
 | 29 | [**Hashtags and Caption SEO**](docs/29-hashtags-and-caption-seo.md) | 5-tag cap, niche vs generic, caption keywords, sends per reach, per-format recipes |
 | 30 | [**Directing and Film Language**](docs/30-directing-and-film-language.md) | 180°/30° rules, eyelines, blocking, coverage order, match on action |
+| 31 | [**Editing Theory and Pacing**](docs/31-editing-theory-and-pacing.md) | Murch Rule of Six, montage, ASL data, cut toolbox, transitions and speed maths |
+| 32 | [**VFX and Compositing**](docs/32-vfx-and-compositing.md) | Linear workflow, keying/despill, roto, tracking, clean plates, CG integration, AOVs |
+| 33 | [**Motion Graphics and Animation**](docs/33-motion-graphics-and-animation.md) | 12 principles with numbers, kinetic type, safe areas, charts, graph editor, shutter |
+| 34 | [**Sound Editing**](docs/34-sound-editing.md) | Dialogue, EQ/compression numbers, Foley/ambience, loudness, true peak, reverb |
 
 ---
 
