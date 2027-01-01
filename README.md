@@ -100,6 +100,7 @@
 | AI generation & consistency: prompting, character lock, 3D/parallax, highlights | 06, 08, 10, 17 | Researched + partly tested |
 | AI generation bulk (Stage 5): verified video/image model matrices, LoRA/adapters/ControlNet, prompting/production/disclosure | 35–38 | Theory documented, assignments pending |
 | Colour & sound bulk (Stage 6): colour science, grading workflow/looks, sound design/scoring, platform colour+sound | 39–42 | Theory documented, assignments pending |
+| Storytelling & genres bulk (Stage 7): narrative structure, attention/retention science, genre visual language, social formats/typography/marketing | 43–46 | Theory documented, assignments pending |
 | Filmmaking foundations: photography/optics, lighting, directing/film language | 24, 25, 27, 30 | Theory documented, assignments pending |
 | Post-production bulk: editing theory, VFX/compositing, motion graphics, sound | 31–34 | Theory documented, assignments pending |
 | Series & publishing: show bible, voice lock, platforms, copyright/ethics/accessibility | 19, 20, 28 | Applied to a live series |
@@ -155,6 +156,10 @@ The full staged curriculum and honest gap assessment live in [Guide 24](docs/24-
 | 40 | [**Colour Grading Workflow**](docs/40-colour-grading-workflow.md) | Correction before look, hero shot matching, secondaries, skin line, print emulation, halation/grain, FFmpeg grades |
 | 41 | [**Sound Design & Scoring**](docs/41-sound-design-and-scoring.md) | Motifs, silence, tension, psychoacoustics, Atmos/binaural, lip-sync tolerance, scoring, ducking, stems |
 | 42 | [**Colour + Sound on Platforms**](docs/42-colour-sound-platforms.md) | Compression/banding, HDR per platform, phone displays, WCAG/CVD captions, colour psychology evidence, Edits app |
+| 43 | [**Narrative Structure & Storytelling**](docs/43-narrative-structure.md) | Five structure models with beat %, Want/Need arc, suspense vs surprise, curiosity/transportation evidence, six emotional arcs |
+| 44 | [**Attention & Retention Science**](docs/44-attention-retention-science.md) | Salience/gaze, ~4 chunks, cognitive load, hook timing, AVD/APV maths, loop/peak-end, official algorithm signals |
+| 45 | [**Genre Visual Language**](docs/45-genre-visual-language.md) | 24-genre matrix: framing/lens, lighting ratio, colour, movement, ASL, sound, mistakes, short-form adaptation |
+| 46 | [**Social Formats, Typography & Marketing**](docs/46-social-formats-typography-marketing.md) | 9 social formats, kinetic type/safe areas/CPS, marketing evidence, Edits app to Dec 2026, official algorithm rotation |
 
 ---
 
