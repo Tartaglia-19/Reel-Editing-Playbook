@@ -17,6 +17,26 @@
 
 > **No fluff.** Every rule here exists because breaking it made a video worse. Distilled from open-source agent skills on GitHub, editor communities on Reddit, and real production workflows — into one practical, copy-paste-ready playbook.
 
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2200&pause=700&color=FFD23C&center=true&vCenter=true&width=640&lines=Hook+%3D+interrupt+%2B+gap+%2B+stake;Surprise+gets+the+glance.+Relevance+keeps+it.;One+idea+per+scene.+Brain+holds+4+chunks.;Comment+KAGE+%E2%86%92+repo+in+your+DMs" alt="Brain rules typing"/>
+
+<br/>
+
+<img src="https://img.shields.io/github/stars/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=8b1a1a&labelColor=0d0d0d" alt="Stars"/>
+<img src="https://img.shields.io/github/forks/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=3d0c0c&labelColor=0d0d0d" alt="Forks"/>
+<img src="https://img.shields.io/github/last-commit/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=1a0a0a&labelColor=0d0d0d" alt="Last commit"/>
+<img src="https://komarev.com/ghpvc/?username=Tartaglia-19&label=PROFILE+VIEWS&color=8b1a1a&style=for-the-badge" alt="Profile views"/>
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tartaglia-19&theme=react-dark&bg_color=0d0d0d&color=e8b4a0&line=8b1a1a&point=ffd23c&area=true&hide_border=true" width="100%" alt="Contribution activity graph"/>
+
+<img src="https://github-readme-stats.vercel.app/api?username=Tartaglia-19&show_icons=true&theme=dark&bg_color=0d0d0d&title_color=e8b4a0&icon_color=ffd23c&text_color=f5e9e0&hide_border=true" alt="GitHub stats"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Tartaglia-19&theme=dark&background=0d0d0d&ring=8b1a1a&fire=ffd23c&currStreakLabel=e8b4a0&hide_border=true" alt="GitHub streak"/>
+
+</div>
+
 ---
 
 ## 📚 The Guides
