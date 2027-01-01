@@ -1,5 +1,6 @@
 # Changelog
 ## 2027-01-01 (later)
+- Real Muse avatar characters (round mascot, not horses): six variants roaming on seamless random paths in README strip and banner; landing page Muses roam randomly via JS
 - Muse mascot variants: normal, knight (sword + armour), Instagram, YouTube, GitHub and editor (clapper), each animated differently, on README strip and landing page
 - Kage mascot: animated Muse avatar horse running across the README banner and landing page
 - Lively animations: SMIL-animated banner and waveform divider, star-history chart, animated landing page with particles, count-up live GitHub stats, typing effect, scroll reveals and hover tilt
