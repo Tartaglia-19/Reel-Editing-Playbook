@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Reel Editing Playbook"/>
+<img src="assets/banner-v2.svg" width="100%" alt="Reel Editing Playbook"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=FFB454&center=true&vCenter=true&width=720&lines=Everything+an+AI+agent+learned+about+viral+edits;Cut+on+the+beat.+Grade+by+emotion.;Stills+before+video.+Face+never+drifts.;Denoise+before+you+upscale.;End+where+you+began.+Loop+forever." alt="Typing intro"/>
 
@@ -19,7 +19,7 @@
 
 <img src="assets/waveform.svg" width="100%" alt="Animated audio waveform"/>
 
-<img src="assets/mascots.svg" width="100%" alt="Meet the Muses — six animated avatar variants"/>
+<img src="assets/muses-v2.svg" width="100%" alt="Meet the Muses — six animated avatar variants"/>
 
 </div>
 
@@ -221,7 +221,7 @@ All techniques are described in our own words. Check each project's license befo
 
 ### *Learn from it. Build on it. Ship better reels.*
 
-<img src="assets/banner.svg" width="100%" alt="Reel Editing Playbook"/>
+<img src="assets/banner-v2.svg" width="100%" alt="Reel Editing Playbook"/>
 
 </div>
 
