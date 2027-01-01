@@ -160,6 +160,10 @@ The full staged curriculum and honest gap assessment live in [Guide 24](docs/24-
 | 44 | [**Attention & Retention Science**](docs/44-attention-retention-science.md) | Salience/gaze, ~4 chunks, cognitive load, hook timing, AVD/APV maths, loop/peak-end, official algorithm signals |
 | 45 | [**Genre Visual Language**](docs/45-genre-visual-language.md) | 24-genre matrix: framing/lens, lighting ratio, colour, movement, ASL, sound, mistakes, short-form adaptation |
 | 46 | [**Social Formats, Typography & Marketing**](docs/46-social-formats-typography-marketing.md) | 9 social formats, kinetic type/safe areas/CPS, marketing evidence, Edits app to Dec 2026, official algorithm rotation |
+| 47 | [**Optics & Digital Imaging**](docs/47-optics-and-digital-imaging.md) | Aberrations diagnosed by shape, breathing/flare/diffraction maths, sensor noise, rolling shutter, Nyquist/moiré, chroma/codec/GOP numbers, artefact diagnosis |
+| 48 | [**3D & Spatial Filmmaking**](docs/48-3d-and-spatial-filmmaking.md) | Pinhole/calibration, depth routes, tracking error thresholds, photogrammetry overlap, splats vs NeRF, LED volumes, mocap, volumetric, world models |
+| 49 | [**Production, Creative Direction & Accessibility**](docs/49-production-creative-accessibility.md) | Stripboards/call sheets/permits, 3-2-1 backup, picture lock/QA, broadcast vs social specs, colour scripting, captions/AD/CVD, licensing, AI disclosure |
+| 50 | [**Reference Analysis, Evaluation & Consolidation**](docs/50-reference-analysis-evaluation-consolidation.md) | 12-point deconstruction, ASL/palette/style cards, transformation protocol, 10 assignments, 100-point rubric with defect caps, hierarchy evidence gates |
 
 ---
 
