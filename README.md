@@ -19,7 +19,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2200&pause=700&color=FFD23C&center=true&vCenter=true&width=640&lines=Hook+%3D+interrupt+%2B+gap+%2B+stake;Surprise+gets+the+glance.+Relevance+keeps+it.;One+idea+per+scene.+Brain+holds+4+chunks.;Comment+KAGE+%E2%86%92+repo+in+your+DMs" alt="Brain rules typing"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2200&pause=700&color=FFD23C&center=true&vCenter=true&width=640&lines=Hook+%3D+interrupt+%2B+gap+%2B+stake;Surprise+gets+the+glance.+Relevance+keeps+it.;One+idea+per+scene.+Brain+holds+4+chunks.;Star+the+repo.+Teach+your+AI." alt="Brain rules typing"/>
 
 <br/>
 
@@ -56,7 +56,7 @@
 </a>
 
 ### 📸 Follow the creator: [@harshdiddy on Instagram](https://www.instagram.com/harshdiddy/)
-*Comment **KAGE** on the reel and the repo link lands in your DMs.*
+*New reels and edits land here first — follow along.*
 
 </div>
 
