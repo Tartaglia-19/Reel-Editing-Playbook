@@ -26,9 +26,9 @@ def build_ass(words):
         for w in line:
             gap = max(0.0, w["start"] - cursor)   # silence before this word
             if gap > 0.01:
-                parts.append(r"{\k%d} " % int(gap*100))
+                parts.append(r"{\k%d} " % round(gap*100))
             dur = max(0.01, w["end"] - w["start"])
-            parts.append(r"{\k%d}%s " % (int(dur*100), esc(str(w["word"]))))
+            parts.append(r"{\k%d}%s " % (round(dur*100), esc(str(w["word"]))))
             cursor = w["end"]
         ass.append(f"Dialogue: 0,{ts(line[0]['start'])},{ts(line[-1]['end'])},Cap,{''.join(parts).strip()}")
     return "\n".join(ass), len(lines)

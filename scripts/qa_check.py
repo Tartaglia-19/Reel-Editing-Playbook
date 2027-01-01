@@ -19,8 +19,26 @@ def main():
       capture_output=True, text=True).stderr
     m = re.search(r'"input_i"\s*:\s*"([-\d.]+)".*?"input_tp"\s*:\s*"([-\d.]+)"', loud, re.S)
     lufs, tp = (float(m.group(1)), float(m.group(2))) if m else (None, None)
-    head = open(a.input,"rb").read(2_000_000)
-    moov, mdat = head.find(b"moov"), head.find(b"mdat")
+    # Parse MP4 top-level boxes properly (size+type), not raw byte search:
+    # 'moov' bytes can appear inside media data and fool a naive find().
+    moov = mdat = -1
+    with open(a.input, "rb") as fh:
+        offset = 0
+        while True:
+            header = fh.read(8)
+            if len(header) < 8: break
+            size = int.from_bytes(header[:4], "big"); box = header[4:8]
+            if size == 1:  # 64-bit largesize
+                size = int.from_bytes(fh.read(8), "big"); header_len = 16
+            elif size == 0:  # box extends to EOF
+                size = os.path.getsize(a.input) - offset; header_len = 8
+            else:
+                header_len = 8
+            if box == b"moov" and moov == -1: moov = offset
+            if box == b"mdat" and mdat == -1: mdat = offset
+            if moov != -1 and mdat != -1: break
+            if size < header_len: break
+            fh.seek(offset + size); offset += size
     faststart = moov != -1 and (mdat == -1 or moov < mdat)
     checks = [
       ("resolution 1080x1920", (v["width"],v["height"])==(1080,1920), f'{v["width"]}x{v["height"]}'),
