@@ -49,6 +49,17 @@
 
 </div>
 
+<div align="center">
+
+<a href="https://www.instagram.com/harshdiddy/">
+<img src="https://img.shields.io/badge/Instagram-%40harshdiddy-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @harshdiddy"/>
+</a>
+
+### 📸 Follow the creator: [@harshdiddy on Instagram](https://www.instagram.com/harshdiddy/)
+*Comment **KAGE** on the reel and the repo link lands in your DMs.*
+
+</div>
+
 ---
 
 ## 📚 The Guides
