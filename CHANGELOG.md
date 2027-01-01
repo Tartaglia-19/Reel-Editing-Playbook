@@ -1,5 +1,6 @@
 # Changelog
 ## 2027-01-01 (later)
+- Kage mascot: animated Muse avatar horse running across the README banner and landing page
 - Lively animations: SMIL-animated banner and waveform divider, star-history chart, animated landing page with particles, count-up live GitHub stats, typing effect, scroll reveals and hover tilt
 - Muse theme: deep-navy banner (assets/banner.svg), harmonized badges, restyled landing page
 - Guides 22-34: motion easing, Edits app and trends, visual mastery curriculum, photography/optics, free local tools, lighting, series production, hashtags/caption SEO, directing, editing theory, VFX/compositing, motion graphics, sound editing

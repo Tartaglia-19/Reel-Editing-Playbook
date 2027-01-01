@@ -103,4 +103,55 @@
 <rect x="1064" y="270" width="7" height="44" rx="3.5" fill="url(#line)" opacity=".75"><animate attributeName="height" values="44;22;58;44" dur="1.62s" repeatCount="indefinite"/><animate attributeName="y" values="270;281;263;270" dur="1.62s" repeatCount="indefinite"/></rect>
 <rect x="1083" y="271" width="7" height="43" rx="3.5" fill="url(#line)" opacity=".75"><animate attributeName="height" values="43;21;58;43" dur="1.75s" repeatCount="indefinite"/><animate attributeName="y" values="271;282;263;271" dur="1.75s" repeatCount="indefinite"/></rect>
 
+
+<defs>
+<g id="kageHorse">
+  <!-- flowing tail -->
+  <path d="M58 42 C34 30 14 34 4 52 C16 50 24 58 20 74 C34 66 48 62 60 60 Z" fill="#FF8A3D"/>
+  <!-- far legs (darker) -->
+  <g stroke="#C9BBA6" stroke-width="9" stroke-linecap="round" fill="none">
+    <path d="M132 66 L150 92 L172 96"><animateTransform attributeName="transform" type="rotate" values="-18 132 66;22 132 66;-18 132 66" dur="0.55s" repeatCount="indefinite"/></path>
+    <path d="M68 66 L48 90 L28 96"><animateTransform attributeName="transform" type="rotate" values="20 68 66;-20 68 66;20 68 66" dur="0.55s" repeatCount="indefinite"/></path>
+  </g>
+  <!-- body -->
+  <ellipse cx="100" cy="52" rx="50" ry="21" fill="#F2EEE6" transform="rotate(-4 100 52)"/>
+  <!-- neck + head -->
+  <path d="M128 62 L152 18 L172 10 L196 26 L198 36 L176 40 L160 34 L146 70 Z" fill="#F2EEE6"/>
+  <path d="M156 16 L150 2 L164 10 Z" fill="#F2EEE6"/>
+  <!-- mane -->
+  <path d="M150 14 C136 26 128 44 130 64 C120 48 124 24 140 8 Z" fill="#FFB454"/>
+  <circle cx="176" cy="24" r="3.2" fill="#070B18"/>
+  <circle cx="192" cy="33" r="2" fill="#070B18" opacity=".55"/>
+  <!-- near legs -->
+  <g stroke="#F2EEE6" stroke-width="10" stroke-linecap="round" fill="none">
+    <path d="M140 68 L162 88 L186 86"><animateTransform attributeName="transform" type="rotate" values="24 140 68;-22 140 68;24 140 68" dur="0.55s" repeatCount="indefinite"/></path>
+    <path d="M62 68 L40 92 L16 90"><animateTransform attributeName="transform" type="rotate" values="-22 62 68;24 62 68;-22 62 68" dur="0.55s" repeatCount="indefinite"/></path>
+  </g>
+  <!-- saddle mark: play button -->
+  <circle cx="102" cy="50" r="13" fill="#070B18"/>
+  <path d="M98 43 L110 50 L98 57 Z" fill="#FFD60A"/>
+</g>
+</defs>
+<!-- KAGE: the Muse avatar, running the playbook -->
+<line x1="0" y1="328" x2="1280" y2="328" stroke="#FFB454" stroke-width="3" stroke-dasharray="26 18" opacity=".8">
+  <animate attributeName="stroke-dashoffset" values="0;-176" dur="1.2s" repeatCount="indefinite"/>
+</line>
+<g>
+  <animateTransform attributeName="transform" type="translate" values="-260 218;1340 218" dur="9s" repeatCount="indefinite"/>
+  <g opacity=".16" transform="translate(-64 6) scale(1.02)"><use href="#kageHorse"/></g>
+  <g opacity=".30" transform="translate(-32 3) scale(1.01)"><use href="#kageHorse"/></g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -9;0 0" dur="0.55s" repeatCount="indefinite"/>
+    <use href="#kageHorse"/>
+  </g>
+  <g font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-weight="800">
+    <rect x="58" y="-34" width="96" height="26" rx="13" fill="#FFB454"/>
+    <text x="106" y="-16" text-anchor="middle" font-size="15" letter-spacing="2" fill="#070B18">KAGE</text>
+  </g>
+  <g fill="#FFD60A">
+    <circle cx="6" cy="104" r="5" opacity=".8"><animate attributeName="cx" values="6;-26" dur="0.55s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="0.55s" repeatCount="indefinite"/></circle>
+    <circle cx="26" cy="108" r="4" opacity=".7"><animate attributeName="cx" values="26;-8" dur="0.55s" begin="0.18s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0" dur="0.55s" begin="0.18s" repeatCount="indefinite"/></circle>
+    <circle cx="150" cy="106" r="4" opacity=".7"><animate attributeName="cx" values="150;116" dur="0.55s" begin="0.3s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0" dur="0.55s" begin="0.3s" repeatCount="indefinite"/></circle>
+  </g>
+</g>
 </svg>
