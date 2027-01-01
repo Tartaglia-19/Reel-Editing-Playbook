@@ -117,8 +117,8 @@ The full staged curriculum and honest gap assessment live in [Guide 24](docs/24-
 | 01 | [**Beat Sync & Pacing**](docs/01-beat-sync-and-pacing.md) | Detect real beats, snap cuts, pace by emotion |
 | 02 | [**Quality Pipeline**](docs/02-quality-pipeline.md) | Denoise → upscale → sharpen, in the right order |
 | 03 | [**Transitions & Effects**](docs/03-transitions-and-effects.md) | Whip pans, flash cuts, glow, emphasis zoom |
-| 04 | [**Colour Grading**](docs/04-colour-grading.md) | Grade by emotion, not by preset name |
-| 05 | [**Captions**](docs/05-captions.md) | Word-by-word karaoke captions that stay readable |
+| 04 | [**Colour Grading**](docs/04-colour-grading.md) | Practical quick reference: 10 emotion→look FFmpeg recipes, LUT strength, halation, skin protection, phone proofing |
+| 05 | [**Captions**](docs/05-captions.md) | Practical caption system: word timing, CPS maths, full ASS karaoke spec, safe box, contrast, QA |
 | 06 | [**AI Video Generation**](docs/06-ai-video-generation.md) | Character consistency without face drift |
 | 07 | [**Cinematic Shots**](docs/07-cinematic-shots.md) | Shot size, angle, lens, composition |
 | 08 | [**3D & Parallax Edits**](docs/08-3d-parallax.md) | Turn one photo into a moving 3D shot |
@@ -129,9 +129,9 @@ The full staged curriculum and honest gap assessment live in [Guide 24](docs/24-
 | 13 | [**How the Human Brain Watches**](docs/13-human-brain.md) | Prediction, curiosity, salience, cognitive load |
 | 14 | [**Teach Your AI to Edit**](docs/14-teach-your-ai.md) | The feedback loop that trains an agent's taste |
 | 15 | [**Data & Benchmarks**](docs/15-data-benchmarks.md) | Retention, share-rate, caption/hashtag numbers |
-| 16 | [**FFmpeg Recipes**](docs/16-ffmpeg-recipes.md) | Copy-paste commands, beat math, export |
-| 17 | [**Prompt Library**](docs/17-prompt-library.md) | Generic AI shot/motion prompt templates |
-| 18 | [**Retention Math**](docs/18-retention-math.md) | Judge formats by medians, share rate |
+| 16 | [**FFmpeg Recipes**](docs/16-ffmpeg-recipes.md) | Copy-paste cookbook: probe/trim/concat/crop/xfade/loudnorm/ducking + error diagnosis table |
+| 17 | [**Prompt Library**](docs/17-prompt-library.md) | 11 copy-paste templates, camera/lighting phrasing banks, per-model constraint tails, failure codes |
+| 18 | [**Retention Math**](docs/18-retention-math.md) | Metrics workbook: rate formulas, curve diagnosis, medians/Wilson intervals, prediction log, kill/iterate/sequel |
 | 19 | [**Audio & Platforms**](docs/19-audio-and-platforms.md) | LUFS, ducking, SFX timing, IG/TikTok/Shorts cheat sheets |
 | 20 | [**Copyright, Ethics & Accessibility**](docs/20-copyright-ethics-accessibility.md) | AI likeness, labelling, readable captions for everyone |
 | 21 | [**Mobile, Before/After & Pipeline**](docs/21-mobile-before-after-pipeline.md) | CapCut/InShot translation, full 30s test pipeline |
