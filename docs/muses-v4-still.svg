@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="330" viewBox="0 0 1280 330" role="img" aria-label="Meet the Muses - six plush Muse avatar variants">
+<defs>
+<radialGradient id="fur" cx=".42" cy=".34" r=".85"><stop offset="0" stop-color="#FBF1DE"/><stop offset=".62" stop-color="#F1DFC0"/><stop offset="1" stop-color="#DEC39B"/></radialGradient>
+<radialGradient id="face" cx=".5" cy=".42" r=".75"><stop offset="0" stop-color="#FFF9EE"/><stop offset="1" stop-color="#F7E7CC"/></radialGradient>
+<linearGradient id="ig" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FEDA75"/><stop offset=".5" stop-color="#D62976"/><stop offset="1" stop-color="#4F5BD5"/></linearGradient>
+<linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9EEF6"/><stop offset=".55" stop-color="#B9C6DA"/><stop offset="1" stop-color="#8496B2"/></linearGradient>
+<linearGradient id="bgG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080A12"/><stop offset=".55" stop-color="#0C0F1D"/><stop offset="1" stop-color="#12162B"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#5B6CF0" stop-opacity=".45"/><stop offset=".55" stop-color="#A99BFF" stop-opacity=".14"/><stop offset="1" stop-color="#A99BFF" stop-opacity="0"/></radialGradient>
+</defs><rect width="1280" height="330" rx="24" fill="url(#bgG)"/>
+<circle cx="1180" cy="30" r="180" fill="url(#glow)"/><circle cx="90" cy="310" r="160" fill="url(#glow)"/>
+<text x="640" y="15" text-anchor="middle" font-family="Inter,Segoe UI,Arial" font-size="11" letter-spacing="4" fill="#A99BFF">MEET THE MUSES</text>
+<rect x="7" y="18" width="200" height="252" rx="22" fill="#10131F" stroke="#232840"/>
+<g transform="translate(107 148) scale(0.94)"><g>
+<ellipse cx="0" cy="72" rx="36" ry="7" fill="#000" opacity=".35"/>
+<ellipse cx="-19" cy="64" rx="14" ry="8" fill="#E9D3AC"></ellipse>
+<ellipse cx="20" cy="64" rx="14" ry="8" fill="#E9D3AC"></ellipse>
+<path d="M-42 6 Q-64 18 -56 40 Q-50 50 -40 44 Q-34 26 -36 12 Z" fill="url(#fur)"></path>
+<path d="M42 6 Q64 -6 60 -30 Q56 -40 46 -34 Q38 -16 38 4 Z" fill="url(#fur)"></path>
+<path d="M0 -70 C34 -70 48 -44 48 -8 C48 34 34 66 0 66 C-34 66 -48 34 -48 -8 C-48 -44 -34 -70 0 -70Z" fill="url(#fur)"/>
+<path d="M-30 -58 q2 -5 4 -4" stroke="#EBD8B4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".5"/><path d="M-20 -60 q2 -5 4 -4" stroke="#EBD8B4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".5"/><path d="M-10 -63 q2 -5 4 -4" stroke="#EBD8B4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".5"/><path d="M0 -66 q2 -5 4 -4" stroke="#EBD8B4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".5"/><path d="M10 -63 q2 -5 4 -4" stroke="#EBD8B4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".5"/><path d="M20 -60 q2 -5 4 -4" stroke="#EBD8B4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".5"/><path d="M30 -58 q2 -5 4 -4" stroke="#EBD8B4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".5"/>
+<path d="M-45 30 Q0 48 45 30 L42 62 Q0 74 -42 62 Z" fill="#2E7D8C"/>
+<ellipse cx="0" cy="-30" rx="33" ry="31" fill="url(#face)" stroke="#E4CCA2" stroke-width="2"/>
+<ellipse cx="-21" cy="-18" rx="7" ry="4.6" fill="#F6A8A0" opacity=".65"/>
+<ellipse cx="21" cy="-18" rx="7" ry="4.6" fill="#F6A8A0" opacity=".65"/>
+<ellipse cx="-12" cy="-32" rx="3.6" ry="3.6" fill="#2B2118"></ellipse>
+<ellipse cx="12" cy="-32" rx="3.6" ry="3.6" fill="#2B2118"></ellipse>
+<path d="M-5 -20 Q0 -15.5 5 -20" stroke="#6B5540" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+<path d="M-38 -38 A40 40 0 0 1 38 -38" stroke="#E8734A" stroke-width="7" fill="none" stroke-linecap="round"/>
+<rect x="-47" y="-44" width="15" height="26" rx="7" fill="#E8734A"/><rect x="32" y="-44" width="15" height="26" rx="7" fill="#E8734A"/>
+<circle cx="0" cy="46" r="11" fill="#0E3A44"/><path d="M-3 40 L7 46 L-3 52 Z" fill="#fff"/>
+</g></g>
+<text x="107" y="296" text-anchor="middle" font-family="Inter,Segoe UI,Arial" font-size="15" font-weight="700" letter-spacing="1.5" fill="#EEF0F8">MUSE</text>
+<text x="107" y="316" text-anchor="middle" font-family="Inter,Segoe UI,Arial" font-size="13" fill="#A7AFC4">runs the playbook</text><rect x="220" y="18" width="200" height="252" rx="22" fill="#10131F" stroke="#232840"/>
+<g transform="translate(320 148) scale(0.94)"><g>
+<ellipse cx="0" cy="72" rx="36" ry="7" fill="#000" opacity=".35"/>
+<ellipse cx="-19" cy="64" rx="14" ry="8" fill="#E9D3AC"></ellipse>
+<ellipse cx="20" cy="64" rx="14" ry="8" fill="#E9D3AC"></ellipse>
+<path d="M-42 6 Q-64 18 -56 40 Q-50 50 -40 44 Q-34 26 -36 12 Z" fill="url(#fur)"></path>
+<path d="M42 6 Q64 -6 60 -30 Q56 -40 46 -34 Q38 -16 38 4 Z" fill="url(#fur)"></path>
+<path d="M0 -70 C34 -70 48 -44 48 -8 C48 34 34 66 0 66 C-34 66 -48 34 -48 -8 C-48 -44 -34 -70 0 -70Z" fill="url(#fur)"/>
+<path d="M-30 -58 q2 -5 4 -4" stroke="#EBD8B4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".5"/><path d="M-20 -60 q2 -5 4 -4" stroke="#EBD8B4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".5"/><path d="M-10 -63 q2 -5 4 -4" stroke="#EBD8B4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".5"/><path d="M0 -66 q2 -5 4 -4" stroke="#EBD8B4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".5"/><path d="M10 -63 q2 -5 4 -4" stroke="#EBD8B4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".5"/><path d="M20 -60 q2 -5 4 -4" stroke="#EBD8B4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".5"/><path d="M30 -58 q2 -5 4 -4" stroke="#EBD8B4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".5"/>
+<path d="M-45 30 Q0 48 45 30 L42 62 Q0 74 -42 62 Z" fill="#5B6CF0"/>
+<ellipse cx="0" cy="-30" rx="33" ry="31" fill="url(#face)" stroke="#E4CCA2" stroke-width="2"/>
+<ellipse cx="-21" cy="-18" rx="7" ry="4.6" fill="#F6A8A0" opacity=".65"/>
+<ellipse cx="21" cy="-18" rx="7" ry="4.6" fill="#F6A8A0" opacity=".65"/>
+<ellipse cx="-12" cy="-32" rx="3.6" ry="3.6" fill="#2B2118"></ellipse>
+<ellipse cx="12" cy="-32" rx="3.6" ry="3.6" fill="#2B2118"></ellipse>
+<path d="M-5 -20 Q0 -15.5 5 -20" stroke="#6B5540" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+<path d="M0 -96 Q14 -88 10 -72 Q2 -82 -8 -74 Q-6 -90 0 -96Z" fill="#5B6CF0"/>
+<path d="M-36 -46 A37 34 0 0 1 36 -46 L36 -42 L-36 -42 Z" fill="url(#steel)"/>
+<rect x="-36" y="-46" width="72" height="6" rx="3" fill="#6E7FA3"/>
+<circle cx="0" cy="-58" r="4" fill="#A99BFF"/>
+<path d="M-40 22 L-58 30 L-54 58 Q-46 66 -38 58 Z" fill="url(#steel)" stroke="#6E7FA3" stroke-width="2"/>
+<path d="M-48 34 l7 14 M-41 34 l-7 14" stroke="#5B6CF0" stroke-width="3" stroke-linecap="round"/>
+<g><path d="M58 -6 L86 -52 L92 -46 L66 2 Z" fill="url(#steel)"/><rect x="50" y="-10" width="18" height="6" rx="3" transform="rotate(-52 59 -7)" fill="#8A6D3B"/></g>
+</g></g>
+<text x="320" y="296" text-anchor="middle" font-family="Inter,Segoe UI,Arial" font-size="15" font-weight="700" letter-spacing="1.5" fill="#EEF0F8">KNIGHT MUSE</text>
+<text x="320" y="316" text-anchor="middle" font-family="Inter,Segoe UI,Arial" font-size="13" fill="#A7AFC4">sword + armour</text><rect x="433" y="18" width="200" height="252" rx="22" fill="#10131F" stroke="#232840"/>
+<g transform="translate(533 148) scale(0.94)"><g>
+<ellipse cx="0" cy="72" rx="36" ry="7" fill="#000" opacity=".35"/>
+<ellipse cx="-19" cy="64" rx="14" ry="8" fill="#E9D3AC"></ellipse>
+<ellipse cx="20" cy="64" rx="14" ry="8" fill="#E9D3AC"></ellipse>
+<path d="M-42 6 Q-64 18 -56 40 Q-50 50 -40 44 Q-34 26 -36 12 Z" fill="url(#fur)"></path>
+<path d="M42 6 Q64 -6 60 -30 Q56 -40 46 -34 Q38 -16 38 4 Z" fill="url(#fur)"></path>
+<path d="M0 -70 C34 -70 48 -44 48 -8 C48 34 34 66 0 66 C-34 66 -48 34 -48 -8 C-48 -44 -34 -70 0 -70Z" fill="url(#fur)"/>
+<path d="M-30 -58 q2 -5 4 -4" stroke="#EBD8B4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".5"/><path d="M-20 -60 q2 -5 4 -4" stroke="#EBD8B4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".5"/><path d="M-10 -63 q2 -5 4 -4" stroke="#EBD8B4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".5"/><path d="M0 -66 q2 -5 4 -4" stroke="#EBD8B4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".5"/><path d="M10 -63 q2 -5 4 -4" stroke="#EBD8B4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".5"/><path d="M20 -60 q2 -5 4 -4" stroke="#EBD8B4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".5"/><path d="M30 -58 q2 -5 4 -4" stroke="#EBD8B4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".5"/>
+<path d="M-45 30 Q0 48 45 30 L42 62 Q0 74 -42 62 Z" fill="#D62976"/>
+<ellipse cx="0" cy="-30" rx="33" ry="31" fill="url(#face)" stroke="#E4CCA2" stroke-width="2"/>
+<ellipse cx="-21" cy="-18" rx="7" ry="4.6" fill="#F6A8A0" opacity=".65"/>
+<ellipse cx="21" cy="-18" rx="7" ry="4.6" fill="#F6A8A0" opacity=".65"/>
+<ellipse cx="-12" cy="-32" rx="3.6" ry="3.6" fill="#2B2118"></ellipse>
+<ellipse cx="12" cy="-32" rx="3.6" ry="3.6" fill="#2B2118"></ellipse>
+<path d="M-5 -20 Q0 -15.5 5 -20" stroke="#6B5540" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+<rect x="-17" y="32" width="34" height="34" rx="10" fill="url(#ig)"/>
+<circle cx="0" cy="49" r="9" fill="none" stroke="#fff" stroke-width="3.4"/><circle cx="10" cy="40" r="2.6" fill="#fff"/>
+<g><path d="M44 -58 q7 -10 14 0 q7 -10 14 0 q0 12 -14 20 q-14 -8 -14 -20Z" fill="#E93D6E"/></g>
+</g></g>
+<text x="533" y="296" text-anchor="middle" font-family="Inter,Segoe UI,Arial" font-size="15" font-weight="700" letter-spacing="1.5" fill="#EEF0F8">INSTAGRAM MUSE</text>
+<text x="533" y="316" text-anchor="middle" font-family="Inter,Segoe UI,Arial" font-size="13" fill="#A7AFC4">hearts + camera</text><rect x="646" y="18" width="200" height="252" rx="22" fill="#10131F" stroke="#232840"/>
+<g transform="translate(746 148) scale(0.94)"><g>
+<ellipse cx="0" cy="72" rx="36" ry="7" fill="#000" opacity=".35"/>
+<ellipse cx="-19" cy="64" rx="14" ry="8" fill="#E9D3AC"></ellipse>
+<ellipse cx="20" cy="64" rx="14" ry="8" fill="#E9D3AC"></ellipse>
+<path d="M-42 6 Q-64 18 -56 40 Q-50 50 -40 44 Q-34 26 -36 12 Z" fill="url(#fur)"></path>
+<path d="M42 6 Q64 -6 60 -30 Q56 -40 46 -34 Q38 -16 38 4 Z" fill="url(#fur)"></path>
+<path d="M0 -70 C34 -70 48 -44 48 -8 C48 34 34 66 0 66 C-34 66 -48 34 -48 -8 C-48 -44 -34 -70 0 -70Z" fill="url(#fur)"/>
+<path d="M-30 -58 q2 -5 4 -4" stroke="#EBD8B4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".5"/><path d="M-20 -60 q2 -5 4 -4" stroke="#EBD8B4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".5"/><path d="M-10 -63 q2 -5 4 -4" stroke="#EBD8B4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".5"/><path d="M0 -66 q2 -5 4 -4" stroke="#EBD8B4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".5"/><path d="M10 -63 q2 -5 4 -4" stroke="#EBD8B4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".5"/><path d="M20 -60 q2 -5 4 -4" stroke="#EBD8B4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".5"/><path d="M30 -58 q2 -5 4 -4" stroke="#EBD8B4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".5"/>
+<path d="M-45 30 Q0 48 45 30 L42 62 Q0 74 -42 62 Z" fill="#3A3F55"/>
+<ellipse cx="0" cy="-30" rx="33" ry="31" fill="url(#face)" stroke="#E4CCA2" stroke-width="2"/>
+<ellipse cx="-21" cy="-18" rx="7" ry="4.6" fill="#F6A8A0" opacity=".65"/>
+<ellipse cx="21" cy="-18" rx="7" ry="4.6" fill="#F6A8A0" opacity=".65"/>
+<ellipse cx="-12" cy="-32" rx="3.6" ry="3.6" fill="#2B2118"></ellipse>
+<ellipse cx="12" cy="-32" rx="3.6" ry="3.6" fill="#2B2118"></ellipse>
+<path d="M-5 -20 Q0 -15.5 5 -20" stroke="#6B5540" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+<path d="M-34 -52 A36 30 0 0 1 34 -52 L34 -46 L-34 -46 Z" fill="#D92B2B"/>
+<rect x="18" y="-52" width="30" height="7" rx="3.5" fill="#B01E1E"/>
+<circle cx="0" cy="44" r="13" fill="#FF0033"></circle><path d="M-4 37 L8 44 L-4 51 Z" fill="#fff"/>
+<rect x="-26" y="62" width="52" height="5" rx="2.5" fill="#3A3F55"/><rect x="-26" y="62" width="26" height="5" rx="2.5" fill="#FF0033"></rect>
+</g></g>
+<text x="746" y="296" text-anchor="middle" font-family="Inter,Segoe UI,Arial" font-size="15" font-weight="700" letter-spacing="1.5" fill="#EEF0F8">YOUTUBE MUSE</text>
+<text x="746" y="316" text-anchor="middle" font-family="Inter,Segoe UI,Arial" font-size="13" fill="#A7AFC4">play + progress</text><rect x="859" y="18" width="200" height="252" rx="22" fill="#10131F" stroke="#232840"/>
+<g transform="translate(959 148) scale(0.94)"><g>
+<ellipse cx="0" cy="72" rx="36" ry="7" fill="#000" opacity=".35"/>
+<ellipse cx="-19" cy="64" rx="14" ry="8" fill="#E9D3AC"></ellipse>
+<ellipse cx="20" cy="64" rx="14" ry="8" fill="#E9D3AC"></ellipse>
+<path d="M-42 6 Q-64 18 -56 40 Q-50 50 -40 44 Q-34 26 -36 12 Z" fill="url(#fur)"></path>
+<path d="M42 6 Q64 -6 60 -30 Q56 -40 46 -34 Q38 -16 38 4 Z" fill="url(#fur)"></path>
+<path d="M0 -70 C34 -70 48 -44 48 -8 C48 34 34 66 0 66 C-34 66 -48 34 -48 -8 C-48 -44 -34 -70 0 -70Z" fill="url(#fur)"/>
+<path d="M-30 -58 q2 -5 4 -4" stroke="#EBD8B4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".5"/><path d="M-20 -60 q2 -5 4 -4" stroke="#EBD8B4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".5"/><path d="M-10 -63 q2 -5 4 -4" stroke="#EBD8B4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".5"/><path d="M0 -66 q2 -5 4 -4" stroke="#EBD8B4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".5"/><path d="M10 -63 q2 -5 4 -4" stroke="#EBD8B4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".5"/><path d="M20 -60 q2 -5 4 -4" stroke="#EBD8B4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".5"/><path d="M30 -58 q2 -5 4 -4" stroke="#EBD8B4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".5"/>
+<path d="M-45 30 Q0 48 45 30 L42 62 Q0 74 -42 62 Z" fill="#232B3D"/>
+<ellipse cx="0" cy="-30" rx="33" ry="31" fill="url(#face)" stroke="#E4CCA2" stroke-width="2"/>
+<ellipse cx="-21" cy="-18" rx="7" ry="4.6" fill="#F6A8A0" opacity=".65"/>
+<ellipse cx="21" cy="-18" rx="7" ry="4.6" fill="#F6A8A0" opacity=".65"/>
+<ellipse cx="-12" cy="-32" rx="3.6" ry="3.6" fill="#2B2118"></ellipse>
+<ellipse cx="12" cy="-32" rx="3.6" ry="3.6" fill="#2B2118"></ellipse>
+<path d="M-5 -20 Q0 -15.5 5 -20" stroke="#6B5540" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+<path d="M-34 -56 L-40 -82 L-14 -66 Z" fill="#232B3D"/><path d="M34 -56 L40 -82 L14 -66 Z" fill="#232B3D"/>
+<path d="M-32 -58 L-35 -74 L-19 -63 Z" fill="#F6A8A0"/><path d="M32 -58 L35 -74 L19 -63 Z" fill="#F6A8A0"/>
+<text x="0" y="54" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="19" font-weight="700" fill="#5AA9FF">&lt;/&gt;</text>
+<circle cx="-16" cy="-84" r="3.4" fill="#A99BFF"></circle><circle cx="0" cy="-84" r="3.4" fill="#A99BFF"></circle><circle cx="16" cy="-84" r="3.4" fill="#A99BFF"></circle>
+</g></g>
+<text x="959" y="296" text-anchor="middle" font-family="Inter,Segoe UI,Arial" font-size="15" font-weight="700" letter-spacing="1.5" fill="#EEF0F8">GITHUB MUSE</text>
+<text x="959" y="316" text-anchor="middle" font-family="Inter,Segoe UI,Arial" font-size="13" fill="#A7AFC4">code + commits</text><rect x="1072" y="18" width="200" height="252" rx="22" fill="#10131F" stroke="#232840"/>
+<g transform="translate(1172 148) scale(0.94)"><g>
+<ellipse cx="0" cy="72" rx="36" ry="7" fill="#000" opacity=".35"/>
+<ellipse cx="-19" cy="64" rx="14" ry="8" fill="#E9D3AC"></ellipse>
+<ellipse cx="20" cy="64" rx="14" ry="8" fill="#E9D3AC"></ellipse>
+<path d="M-42 6 Q-64 18 -56 40 Q-50 50 -40 44 Q-34 26 -36 12 Z" fill="url(#fur)"></path>
+<path d="M42 6 Q64 -6 60 -30 Q56 -40 46 -34 Q38 -16 38 4 Z" fill="url(#fur)"></path>
+<path d="M0 -70 C34 -70 48 -44 48 -8 C48 34 34 66 0 66 C-34 66 -48 34 -48 -8 C-48 -44 -34 -70 0 -70Z" fill="url(#fur)"/>
+<path d="M-30 -58 q2 -5 4 -4" stroke="#EBD8B4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".5"/><path d="M-20 -60 q2 -5 4 -4" stroke="#EBD8B4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".5"/><path d="M-10 -63 q2 -5 4 -4" stroke="#EBD8B4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".5"/><path d="M0 -66 q2 -5 4 -4" stroke="#EBD8B4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".5"/><path d="M10 -63 q2 -5 4 -4" stroke="#EBD8B4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".5"/><path d="M20 -60 q2 -5 4 -4" stroke="#EBD8B4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".5"/><path d="M30 -58 q2 -5 4 -4" stroke="#EBD8B4" stroke-width="2" stroke-linecap="round" fill="none" opacity=".5"/>
+<path d="M-45 30 Q0 48 45 30 L42 62 Q0 74 -42 62 Z" fill="#173F35"/>
+<ellipse cx="0" cy="-30" rx="33" ry="31" fill="url(#face)" stroke="#E4CCA2" stroke-width="2"/>
+<ellipse cx="-21" cy="-18" rx="7" ry="4.6" fill="#F6A8A0" opacity=".65"/>
+<ellipse cx="21" cy="-18" rx="7" ry="4.6" fill="#F6A8A0" opacity=".65"/>
+<ellipse cx="-12" cy="-32" rx="3.6" ry="3.6" fill="#2B2118"></ellipse>
+<ellipse cx="12" cy="-32" rx="3.6" ry="3.6" fill="#2B2118"></ellipse>
+<path d="M-5 -20 Q0 -15.5 5 -20" stroke="#6B5540" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+<ellipse cx="6" cy="-60" rx="30" ry="10" fill="#2B2F45"/><rect x="-8" y="-72" width="28" height="13" rx="6" fill="#2B2F45"/><circle cx="20" cy="-70" r="4" fill="#A99BFF"/>
+<g transform="translate(0 18)"><rect x="-26" y="14" width="52" height="34" rx="4" fill="#161A2A" stroke="#232840"/>
+<g><rect x="-26" y="4" width="52" height="11" rx="3" fill="#232840"/>
+<path d="M-20 15 l7 -11 M-6 15 l7 -11 M8 15 l7 -11" stroke="#EEF0F8" stroke-width="4"/></g>
+<path d="M-6 24 L10 31 L-6 38 Z" fill="#5AA9FF"/></g>
+</g></g>
+<text x="1172" y="296" text-anchor="middle" font-family="Inter,Segoe UI,Arial" font-size="15" font-weight="700" letter-spacing="1.5" fill="#EEF0F8">EDITOR MUSE</text>
+<text x="1172" y="316" text-anchor="middle" font-family="Inter,Segoe UI,Arial" font-size="13" fill="#A7AFC4">clapper snap</text>
+</svg>

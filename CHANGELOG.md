@@ -1,4 +1,9 @@
 # Changelog
+## 2027-01-01 (UI audit fixes)
+- Landing page rebuilt around the Playbook: two-column hero, one primary button, one hero animation (reel monitor), nav, six guide topic groups, violet/indigo/blue tokens, self-hosted Instrument Serif + Inter
+- Mascots moved to their own stage (three walkers, px-per-second, no jitter, never covering content); phone muse cards with real text labels
+- Reveal/focus/reduced-motion fixed (no-JS safe, focus-visible, still SVG variants), stats cached and hidden on failure, footer contrast, OG tags + favicon
+- Assets v4 (cache-busted): banner/muses/waveform recoloured, one 8s master loop, waveform beat + playhead, stars out of the title, knight helmet lifted off the eyes
 ## 2027-01-01 (later)
 - Plush Muse avatars v3 matching the real Muse character (cream fuzzy body, oval face inset, dot eyes, pink cheeks): six outfit variants, seamless random roaming, cache-busted filenames
 - Real Muse avatar characters (round mascot, not horses): six variants roaming on seamless random paths in README strip and banner; landing page Muses roam randomly via JS

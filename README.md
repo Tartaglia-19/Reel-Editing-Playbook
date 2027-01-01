@@ -1,25 +1,25 @@
 <div align="center">
 
-<img src="assets/banner-v3.svg" width="100%" alt="Reel Editing Playbook"/>
+<img src="assets/banner-v4.svg" width="100%" alt="Reel Editing Playbook"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=FFB454&center=true&vCenter=true&width=720&lines=Everything+an+AI+agent+learned+about+viral+edits;Cut+on+the+beat.+Grade+by+emotion.;Stills+before+video.+Face+never+drifts.;Denoise+before+you+upscale.;End+where+you+began.+Loop+forever." alt="Typing intro"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=A99BFF&center=true&vCenter=true&width=720&lines=Everything+an+AI+agent+learned+about+viral+edits;Cut+on+the+beat.+Grade+by+emotion.;Stills+before+video.+Face+never+drifts.;Denoise+before+you+upscale.;End+where+you+began.+Loop+forever." alt="Typing intro"/>
 
 <br/>
 
-<img src="https://img.shields.io/badge/FFmpeg-0D1426?style=for-the-badge&logo=ffmpeg&logoColor=FFB454" alt="FFmpeg"/>
-<img src="https://img.shields.io/badge/Python-0D1426?style=for-the-badge&logo=python&logoColor=ffd343" alt="Python"/>
-<img src="https://img.shields.io/badge/Real--ESRGAN-14203D?style=for-the-badge" alt="Real-ESRGAN"/>
-<img src="https://img.shields.io/badge/RIFE-0D1426?style=for-the-badge" alt="RIFE"/>
-<img src="https://img.shields.io/badge/GFPGAN-14203D?style=for-the-badge" alt="GFPGAN"/>
-<img src="https://img.shields.io/badge/License-MIT-FFB454?style=for-the-badge&labelColor=070B18" alt="MIT License"/>
+<img src="https://img.shields.io/badge/FFmpeg-10131F?style=for-the-badge&logo=ffmpeg&logoColor=A99BFF" alt="FFmpeg"/>
+<img src="https://img.shields.io/badge/Python-10131F?style=for-the-badge&logo=python&logoColor=5AA9FF" alt="Python"/>
+<img src="https://img.shields.io/badge/Real--ESRGAN-232840?style=for-the-badge" alt="Real-ESRGAN"/>
+<img src="https://img.shields.io/badge/RIFE-10131F?style=for-the-badge" alt="RIFE"/>
+<img src="https://img.shields.io/badge/GFPGAN-232840?style=for-the-badge" alt="GFPGAN"/>
+<img src="https://img.shields.io/badge/License-MIT-A99BFF?style=for-the-badge&labelColor=080A12" alt="MIT License"/>
 
 </div>
 
 <div align="center">
 
-<img src="assets/waveform.svg" width="100%" alt="Animated audio waveform"/>
+<img src="assets/waveform-v4.svg" width="100%" alt="Animated audio waveform"/>
 
-<img src="assets/muses-v3.svg" width="100%" alt="Meet the Muses — six animated avatar variants"/>
+<img src="assets/muses-v4.svg" width="100%" alt="Meet the Muses — six animated avatar variants"/>
 
 </div>
 
@@ -39,22 +39,22 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2200&pause=700&color=FFD60A&center=true&vCenter=true&width=640&lines=Hook+%3D+interrupt+%2B+gap+%2B+stake;Surprise+gets+the+glance.+Relevance+keeps+it.;One+idea+per+scene.+Brain+holds+4+chunks.;Star+the+repo.+Teach+your+AI." alt="Brain rules typing"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2200&pause=700&color=5AA9FF&center=true&vCenter=true&width=640&lines=Hook+%3D+interrupt+%2B+gap+%2B+stake;Surprise+gets+the+glance.+Relevance+keeps+it.;One+idea+per+scene.+Brain+holds+4+chunks.;Star+the+repo.+Teach+your+AI." alt="Brain rules typing"/>
 
 <br/>
 
-<img src="https://img.shields.io/github/stars/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=FFB454&labelColor=070B18" alt="Stars"/>
-<img src="https://img.shields.io/github/forks/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=2A3A5F&labelColor=070B18" alt="Forks"/>
-<img src="https://img.shields.io/github/last-commit/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=14203D&labelColor=070B18" alt="Last commit"/>
-<img src="https://komarev.com/ghpvc/?username=Tartaglia-19&label=PROFILE+VIEWS&color=FFB454&style=for-the-badge" alt="Profile views"/>
+<img src="https://img.shields.io/github/stars/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=A99BFF&labelColor=080A12" alt="Stars"/>
+<img src="https://img.shields.io/github/forks/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=5B6CF0&labelColor=080A12" alt="Forks"/>
+<img src="https://img.shields.io/github/last-commit/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=232840&labelColor=080A12" alt="Last commit"/>
+<img src="https://komarev.com/ghpvc/?username=Tartaglia-19&label=PROFILE+VIEWS&color=A99BFF&style=for-the-badge" alt="Profile views"/>
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tartaglia-19&theme=react-dark&bg_color=070B18&color=F2EEE6&line=FFB454&point=FFD60A&area=true&hide_border=true" width="100%" alt="Contribution activity graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tartaglia-19&theme=react-dark&bg_color=080A12&color=EEF0F8&line=A99BFF&point=5AA9FF&area=true&hide_border=true" width="100%" alt="Contribution activity graph"/>
 
 <img src="https://api.star-history.com/svg?repos=Tartaglia-19/Reel-Editing-Playbook&type=Date&theme=dark" width="100%" alt="Star history"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Tartaglia-19&theme=dark&background=070B18&ring=FFB454&fire=FFD60A&currStreakLabel=F2EEE6&hide_border=true" alt="GitHub streak"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Tartaglia-19&theme=dark&background=080A12&ring=A99BFF&fire=5AA9FF&currStreakLabel=EEF0F8&hide_border=true" alt="GitHub streak"/>
 
 </div>
 
@@ -62,19 +62,19 @@
 
 ### 📡 Live repo pulse — real-time, free GitHub API
 
-<img src="https://img.shields.io/github/repo-size/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=FFB454&labelColor=070B18" alt="Repo size"/>
-<img src="https://img.shields.io/github/contributors/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=2A3A5F&labelColor=070B18" alt="Contributors"/>
-<img src="https://img.shields.io/github/commit-activity/m/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=14203D&labelColor=070B18" alt="Commits per month"/>
-<img src="https://img.shields.io/github/issues/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=FFB454&labelColor=070B18" alt="Open issues"/>
-<img src="https://img.shields.io/github/languages/top/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=2A3A5F&labelColor=070B18" alt="Top language"/>
-<img src="https://img.shields.io/github/created-at/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=14203D&labelColor=070B18" alt="Created"/>
+<img src="https://img.shields.io/github/repo-size/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=A99BFF&labelColor=080A12" alt="Repo size"/>
+<img src="https://img.shields.io/github/contributors/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=5B6CF0&labelColor=080A12" alt="Contributors"/>
+<img src="https://img.shields.io/github/commit-activity/m/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=232840&labelColor=080A12" alt="Commits per month"/>
+<img src="https://img.shields.io/github/issues/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=A99BFF&labelColor=080A12" alt="Open issues"/>
+<img src="https://img.shields.io/github/languages/top/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=5B6CF0&labelColor=080A12" alt="Top language"/>
+<img src="https://img.shields.io/github/created-at/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=232840&labelColor=080A12" alt="Created"/>
 
 </div>
 
 <div align="center">
 
 <a href="https://www.instagram.com/harshdiddy/">
-<img src="https://img.shields.io/badge/Instagram-%40harshdiddy-14203D?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @harshdiddy"/>
+<img src="https://img.shields.io/badge/Instagram-%40harshdiddy-232840?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @harshdiddy"/>
 </a>
 
 ### 📸 Follow the creator: [@harshdiddy on Instagram](https://www.instagram.com/harshdiddy/)
@@ -86,7 +86,7 @@
 
 <div align="center">
 
-<img src="assets/waveform.svg" width="100%" alt="Animated audio waveform"/>
+<img src="assets/waveform-v4.svg" width="100%" alt="Animated audio waveform"/>
 
 </div>
 
@@ -221,7 +221,7 @@ All techniques are described in our own words. Check each project's license befo
 
 ### *Learn from it. Build on it. Ship better reels.*
 
-<img src="assets/banner-v3.svg" width="100%" alt="Reel Editing Playbook"/>
+<img src="assets/banner-v4.svg" width="100%" alt="Reel Editing Playbook"/>
 
 </div>
 
