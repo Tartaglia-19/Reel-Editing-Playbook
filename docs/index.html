@@ -1,71 +1,75 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Hxrsh — @harshdiddy</title>
-<meta name="description" content="I make reels. I teach AI to edit. Everything we build lands here.">
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hxrsh — @harshdiddy</title><meta name="description" content="I make reels. I teach AI to edit. Everything we build lands here.">
 <style>
 :root{--bg:#070B18;--panel:#0D1426;--border:#1E2A45;--text:#F2EEE6;--muted:#9AA3B8;--accent:#FFB454;--accent2:#FFD60A}
-*{margin:0;padding:0;box-sizing:border-box}
-body{background:radial-gradient(720px 420px at 82% -8%,rgba(255,138,61,.20),transparent 60%),radial-gradient(560px 380px at 8% 108%,rgba(255,180,84,.12),transparent 60%),var(--bg);color:var(--text);font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;min-height:100vh;display:flex;justify-content:center;padding:56px 20px}
-.wrap{width:100%;max-width:480px}
-.mark{width:44px;height:44px;border:2px solid var(--accent);border-radius:50%;display:grid;place-items:center;margin-bottom:22px}
-.mark i{width:10px;height:10px;border-radius:50%;background:var(--accent2);box-shadow:0 0 18px rgba(255,180,84,.9)}
-h1{font-size:56px;font-weight:850;letter-spacing:-2px;line-height:1}
-h1 span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
-.handle{color:var(--accent);font-weight:700;margin:10px 0 16px;font-size:18px;letter-spacing:.4px}
-.bio{color:var(--muted);line-height:1.65;margin-bottom:32px}
-a.card{display:block;background:linear-gradient(180deg,rgba(255,255,255,.025),transparent),var(--panel);border:1px solid var(--border);border-radius:16px;padding:20px;margin-bottom:14px;text-decoration:none;color:var(--text);transition:border-color .2s,transform .2s,box-shadow .2s}
-a.card:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 12px 34px rgba(0,0,0,.35),0 0 0 1px rgba(255,180,84,.12)}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{background:radial-gradient(720px 420px at 82% -8%,rgba(255,138,61,.20),transparent 60%),radial-gradient(560px 380px at 8% 108%,rgba(255,180,84,.12),transparent 60%),var(--bg);color:var(--text);font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;min-height:100vh;display:flex;justify-content:center;padding:56px 20px;overflow-x:hidden}
+#particles{position:fixed;inset:0;z-index:0;pointer-events:none}
+#glow{position:fixed;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(255,180,84,.14),transparent 65%);pointer-events:none;z-index:0;transform:translate(-50%,-50%)}
+.wrap{width:100%;max-width:560px;position:relative;z-index:1}
+.mark{width:52px;height:52px;border:2px dashed var(--accent);border-radius:50%;display:grid;place-items:center;margin-bottom:22px;animation:spin 16s linear infinite}
+.mark i{width:12px;height:12px;border-radius:50%;background:var(--accent2);box-shadow:0 0 22px rgba(255,180,84,.95);animation:pulse 2.2s ease-in-out infinite}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes pulse{50%{transform:scale(1.45)}}
+h1{font-size:64px;font-weight:850;letter-spacing:-2px;line-height:1}
+h1 span{background:linear-gradient(90deg,var(--accent),var(--accent2),var(--accent));background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shimmer 4s linear infinite}
+@keyframes shimmer{to{background-position:200% 0}}
+.handle{color:var(--accent);font-weight:700;margin:10px 0 12px;font-size:18px}
+.bio{color:var(--muted);line-height:1.65;min-height:52px}
+.caret{display:inline-block;width:8px;height:1em;background:var(--accent2);vertical-align:-2px;margin-left:3px;animation:blink .8s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.marquee{overflow:hidden;white-space:nowrap;border-block:1px solid var(--border);padding:10px 0;margin:24px 0;color:var(--accent);font-weight:800;letter-spacing:2px;font-size:12px}
+.marquee div{display:inline-block;animation:scroll 22s linear infinite}@keyframes scroll{to{transform:translateX(-50%)}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px}
+.stat{background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:16px 6px;text-align:center;transition:transform .25s,border-color .25s}
+.stat:hover{transform:translateY(-4px);border-color:var(--accent)}
+.stat b{font-size:24px;display:block;color:var(--accent)}.stat span{font-size:10px;letter-spacing:1px;color:var(--muted);text-transform:uppercase}
+a.card{display:block;background:linear-gradient(180deg,rgba(255,255,255,.03),transparent),var(--panel);border:1px solid var(--border);border-radius:18px;padding:22px;margin-bottom:14px;text-decoration:none;color:var(--text);transition:border-color .25s,box-shadow .25s;will-change:transform}
+a.card:hover{border-color:var(--accent);box-shadow:0 18px 44px rgba(0,0,0,.45)}
 .card .tag{font-size:11px;letter-spacing:2px;color:var(--accent);font-weight:800;text-transform:uppercase}
-.card h2{font-size:20px;margin:6px 0 4px;letter-spacing:-.3px}
-.card p{color:var(--muted);font-size:14px;line-height:1.55}
-.stats{display:flex;gap:12px;margin-bottom:14px}
-.stat{flex:1;background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:16px;text-align:center}
-.stat b{font-size:24px;display:block;color:var(--accent)}
-.stat span{font-size:11px;letter-spacing:1px;color:var(--muted);text-transform:uppercase}
+.card h2{font-size:21px;margin:6px 0 4px}.card p{color:var(--muted);font-size:14px;line-height:1.55}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
 footer{color:#5F6B84;font-size:12px;text-align:center;margin-top:32px;letter-spacing:1px}
-</style>
-</head>
-<body>
-<div class="wrap">
-<div class="mark" aria-hidden="true"><i></i></div>
-<h1>HXR<span>SH</span></h1>
-<div class="handle">@harshdiddy</div>
-<p class="bio">I make reels. I teach AI to edit. Everything we build lands here.</p>
-<div class="stats">
-<div class="stat"><b id="stars">–</b><span>Repo stars</span></div>
+@media(max-width:520px){h1{font-size:50px}.stats{grid-template-columns:repeat(2,1fr)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style></head><body>
+<canvas id="particles" aria-hidden="true"></canvas><div id="glow" aria-hidden="true"></div>
+<div class="wrap"><div class="mark" aria-hidden="true"><i></i></div>
+<h1>HXR<span>SH</span></h1><div class="handle">@harshdiddy</div>
+<p class="bio"><span id="typed"></span><span class="caret"></span></p>
+<div class="marquee" aria-hidden="true"><div>EDITING ✦ DIRECTING ✦ AI GENERATION ✦ SERIES ✦ SOUND ✦ CAPTIONS ✦ RETENTION ✦ EDITING ✦ DIRECTING ✦ AI GENERATION ✦ SERIES ✦ SOUND ✦ CAPTIONS ✦ RETENTION ✦&nbsp;</div></div>
+<div class="stats reveal">
+<div class="stat"><b id="stars">–</b><span>Stars</span></div>
 <div class="stat"><b id="forks">–</b><span>Forks</span></div>
 <div class="stat"><b id="guides">–</b><span>Guides</span></div>
-</div>
-<a class="card" href="https://github.com/Tartaglia-19/Reel-Editing-Playbook">
-<div class="tag">Pinned · Free</div>
-<h2>🎬 Reel Editing Playbook</h2>
-<p>Teach your AI agent to edit, direct and produce short-form video — brain science, FFmpeg recipes, series production, VFX, sound and prompt library. Point your Muse at AGENTS.md and it learns.</p>
-</a>
-<a class="card" href="https://www.instagram.com/harshdiddy/">
-<div class="tag">Watch</div>
-<h2>📸 Instagram — @harshdiddy</h2>
-<p>Relatable reels you'll send to someone. Office majdoor, bestie, mood lines.</p>
-</a>
-<a class="card" href="https://github.com/Tartaglia-19">
-<div class="tag">Build</div>
-<h2>🐙 GitHub — Tartaglia-19</h2>
-<p>Everything we build with AI, in the open.</p>
-</a>
-<footer>BUILT WITH KAGE · WABI-SABI</footer>
-</div>
+<div class="stat"><b id="watchers">–</b><span>Watchers</span></div></div>
+<a class="card reveal" href="https://github.com/Tartaglia-19/Reel-Editing-Playbook"><div class="tag">Pinned · Free</div><h2>🎬 Reel Editing Playbook</h2><p>Teach your AI agent to edit, direct and produce short-form video — brain science, FFmpeg recipes, series production, VFX, sound and prompt library. Point your Muse at AGENTS.md and it learns.</p></a>
+<a class="card reveal" href="https://www.instagram.com/harshdiddy/"><div class="tag">Watch</div><h2>📸 Instagram — @harshdiddy</h2><p>Relatable reels you'll send to someone. Office, bestie, mood lines.</p></a>
+<a class="card reveal" href="https://github.com/Tartaglia-19"><div class="tag">Build</div><h2>🐙 GitHub — Tartaglia-19</h2><p>Everything we build with AI, in the open.</p></a>
+<footer>BUILT WITH KAGE · WABI-SABI</footer></div>
 <script>
-fetch('https://api.github.com/repos/Tartaglia-19/Reel-Editing-Playbook')
-.then(r=>r.json()).then(d=>{
-document.getElementById('stars').textContent=d.stargazers_count;
-document.getElementById('forks').textContent=d.forks_count;
-}).catch(()=>{});
-fetch('https://api.github.com/repos/Tartaglia-19/Reel-Editing-Playbook/contents/docs')
-.then(r=>r.json()).then(d=>{
-document.getElementById('guides').textContent=d.filter(f=>f.name.endsWith('.md')).length;
-}).catch(()=>{});
-</script>
-</body>
-</html>
+const lines=["I make reels. I teach AI to edit.","Everything we build lands here.","Cut on the beat. End where you began."];
+let li=0,ci=0,del=false;const typed=document.getElementById('typed');
+(function type(){const s=lines[li];typed.textContent=s.slice(0,ci);
+if(!del&&ci<s.length){ci++;setTimeout(type,42)}else if(!del){del=true;setTimeout(type,1900)}
+else if(ci>0){ci--;setTimeout(type,18)}else{del=false;li=(li+1)%lines.length;setTimeout(type,350)}})();
+function count(id,to){const el=document.getElementById(id);if(to==null)return;let v=0;const step=Math.max(1,Math.ceil(to/40));
+const t=setInterval(()=>{v+=step;if(v>=to){v=to;clearInterval(t)}el.textContent=v},28)}
+fetch('https://api.github.com/repos/Tartaglia-19/Reel-Editing-Playbook').then(r=>r.json()).then(d=>{count('stars',d.stargazers_count);count('forks',d.forks_count);count('watchers',d.subscribers_count)}).catch(()=>{});
+fetch('https://api.github.com/repos/Tartaglia-19/Reel-Editing-Playbook/contents/docs').then(r=>r.json()).then(d=>count('guides',d.filter(f=>f.name.endsWith('.md')).length)).catch(()=>{});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const glow=document.getElementById('glow');
+addEventListener('pointermove',e=>{glow.style.left=e.clientX+'px';glow.style.top=e.clientY+'px'});
+document.querySelectorAll('a.card').forEach(c=>{
+c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+c.style.transform=`perspective(700px) rotateX(${-y*6}deg) rotateY(${x*6}deg) translateY(-2px)`});
+c.addEventListener('pointerleave',()=>c.style.transform='')});
+const cv=document.getElementById('particles'),ctx=cv.getContext('2d');let W,H,ps=[];
+function size(){W=cv.width=innerWidth;H=cv.height=innerHeight}size();addEventListener('resize',size);
+for(let i=0;i<70;i++)ps.push({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:Math.random()*1.8+.4,s:Math.random()*.35+.08,o:Math.random()*.6+.15,ph:Math.random()*6.28});
+(function draw(t){ctx.clearRect(0,0,W,H);for(const p of ps){p.y-=p.s;if(p.y<-4){p.y=H+4;p.x=Math.random()*W}
+ctx.beginPath();ctx.arc(p.x+Math.sin(t/1400+p.ph)*8,p.y,p.r,0,6.28);
+ctx.fillStyle=`rgba(255,180,84,${p.o*(0.6+0.4*Math.sin(t/700+p.ph))})`;ctx.fill()}requestAnimationFrame(draw)})(0);
+</script></body></html>

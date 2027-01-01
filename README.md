@@ -15,6 +15,12 @@
 
 </div>
 
+<div align="center">
+
+<img src="assets/waveform.svg" width="100%" alt="Animated audio waveform"/>
+
+</div>
+
 > **A living playbook for short-form video and visual production** — editing, directing, photography, lighting, colour, motion graphics, VFX, sound, AI generation, series production, captions, hashtags and retention psychology for Instagram Reels, TikTok and YouTube Shorts. Written so a human can learn it and an AI agent can execute it. It grows by research, production and honest post-mortems: what is **known**, what can be **executed**, and what has actually been **tested** are kept separate — reading is never claimed as mastery.
 
 ## 🧭 Pick your route (don't read everything)
@@ -43,6 +49,8 @@
 <br/><br/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Tartaglia-19&theme=react-dark&bg_color=070B18&color=F2EEE6&line=FFB454&point=FFD60A&area=true&hide_border=true" width="100%" alt="Contribution activity graph"/>
+
+<img src="https://api.star-history.com/svg?repos=Tartaglia-19/Reel-Editing-Playbook&type=Date&theme=dark" width="100%" alt="Star history"/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Tartaglia-19&theme=dark&background=070B18&ring=FFB454&fire=FFD60A&currStreakLabel=F2EEE6&hide_border=true" alt="GitHub streak"/>
 
@@ -73,6 +81,12 @@
 </div>
 
 ---
+
+<div align="center">
+
+<img src="assets/waveform.svg" width="100%" alt="Animated audio waveform"/>
+
+</div>
 
 ## 🗺️ Knowledge map — what this playbook covers
 
