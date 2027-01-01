@@ -32,3 +32,13 @@ Start mild, A/B a 5–10 second sample, then commit. Every denoise trades detail
 ffmpeg -i in.mp4 -vf "vidstabdetect=result=transforms.trf" -f null -
 ffmpeg -i in.mp4 -vf "vidstabtransform=smoothing=10:input=transforms.trf" out.mp4
 ```
+
+## Numbers that matter
+- Instagram recompresses everything; upload the cleanest master you can (CRF 16–18) so their encoder has detail to keep.
+- 1080×1920 at CRF 17, preset slow ≈ 8–15 Mbps for busy footage — healthy for upload.
+- Loudness −14 LUFS integrated, true peak −1 dBTP. Two-pass `loudnorm` beats single-pass.
+- Grain hides banding after platform compression; a light `noise=alls=6` is cheap insurance.
+
+## Filter order cheat sheet
+`crop → denoise → scale (lanczos) → grade → sharpen (cas/unsharp) → grain → encode`
+Sharpening before upscale amplifies artifacts; grading before denoise bakes noise into colour.

@@ -20,6 +20,7 @@ Built from studying open-source agent skills on GitHub, editor communities on Re
 | [08 · 3D & Parallax Edits](docs/08-3d-parallax.md) | Turn one photo into a moving 3D shot |
 | [09 · Frame Generation & Upscaling](docs/09-frame-generation-upscaling.md) | RIFE, Real-ESRGAN, GFPGAN pipeline |
 | [10 · Highlight Extraction](docs/10-highlight-extraction.md) | Find the best clip in long footage automatically |
+| [11 · Cheat Sheet](docs/11-cheat-sheet.md) | One-page pre-flight checklist |
 
 ---
 

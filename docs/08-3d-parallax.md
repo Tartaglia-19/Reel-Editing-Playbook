@@ -26,3 +26,9 @@ RGBA layer cards projected through a 3D pinhole camera (perspective homography) 
 | Dolly zoom | Hero constant size, background expands 45–65% | Dramatic reveal (Vertigo effect) |
 
 Use sub-pixel affine warps with eased curves — integer jumps read as jitter.
+
+## Tuning values
+- Layer count: 3–6 for clean illustrations, up to 24 for photos.
+- Movement amplitude: X ≈ 3.5% of frame width, Y ≈ 1.2%, zoom ≈ 6% over 4s at 30fps.
+- Border-safe zoom guard: scale layers so rotation/translation never reveals empty edges; inpaint what still shows.
+- 60fps render with cubic Bezier flight arcs for buttery loops; figure-8 path loops seamlessly.

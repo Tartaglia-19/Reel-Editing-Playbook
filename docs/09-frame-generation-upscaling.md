@@ -23,3 +23,9 @@ Interpolate first, then retime 2×/4×/8×. Hold frames across detected scene cu
 - VMAF against source: 80–95 is the expected range.
 - Force `-pix_fmt yuv420p` after AI upscale.
 - Check model licenses before commercial use; pin exact model versions.
+
+## Practical settings
+- Real-ESRGAN tile size 400 default; drop to 200 when VRAM-bound.
+- GFPGAN v1.4, `--only_center_face` for portraits; blend restored face back, never replace the whole frame.
+- RIFE v4.6 handles scene cuts; check FILM output for ghost frames at cuts.
+- VMAF 80–95 vs source is healthy; below 80 means a stage is hurting more than helping.

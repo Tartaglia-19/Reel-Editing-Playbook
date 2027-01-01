@@ -38,3 +38,11 @@ Keep: face and body consistent, natural movement
 - Realism: device-based looks (balcony phone, GoPro, broadcast telephoto), natural colour, real-photo references. Avoid words that make output look CGI.
 - Editing protects identity: cut before drift, use hands/detail cutaways.
 - Label AI content where the platform requires it.
+
+## Model behaviour notes
+- Image-to-video holds identity far better than text-to-video because frame one already contains the right face.
+- Some models reject real-person reference photos while accepting AI-generated faces; faceless references pass most reliably.
+- Longer single generations drift; several directed 2–4s clips cut together beat one 10s generation.
+- Cheap tests first: generate stills and short takes before spending on full shots; estimate cost per shot in the plan.
+- Keep the model's own ambience audio when it fits; verify spoken lines with speech-to-text.
+- One voice per character; align dialogue with WSOLA time-stretch rather than re-generating.
