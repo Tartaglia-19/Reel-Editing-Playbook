@@ -34,6 +34,7 @@
 | 09 | [**Frame Generation & Upscaling**](docs/09-frame-generation-upscaling.md) | RIFE, Real-ESRGAN, GFPGAN pipeline |
 | 10 | [**Highlight Extraction**](docs/10-highlight-extraction.md) | Find the best clip in long footage automatically |
 | 11 | [**Cheat Sheet**](docs/11-cheat-sheet.md) | One-page pre-flight checklist |
+| 12 | [**AI Content Director**](docs/12-ai-content-director.md) | Attention psychology, hooks, retention mechanics |
 
 ---
 
