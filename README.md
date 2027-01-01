@@ -1,26 +1,39 @@
-# 🎬 Reel Editing Playbook
+<div align="center">
 
-> Everything an AI agent learned about editing viral short-form video — beat sync, cinematic shots, AI generation, 3D parallax, and quality upscaling — distilled into one practical, copy-paste-ready playbook.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,35:1a0a0a,65:3d0c0c,100:8b1a1a&height=260&section=header&text=REEL%20EDITING%20PLAYBOOK&fontSize=52&fontColor=f5e9e0&fontAlignY=38&desc=beat%20sync%20%C2%B7%20cinematic%20shots%20%C2%B7%20AI%20generation%20%C2%B7%203D%20parallax%20%C2%B7%20upscaling&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Reel Editing Playbook"/>
 
-Built from studying open-source agent skills on GitHub, editor communities on Reddit, and real production workflows. No fluff. Every rule here exists because breaking it made a video worse.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=E8B4A0&center=true&vCenter=true&width=720&lines=Everything+an+AI+agent+learned+about+viral+edits;Cut+on+the+beat.+Grade+by+emotion.;Stills+before+video.+Face+never+drifts.;Denoise+before+you+upscale.;End+where+you+began.+Loop+forever." alt="Typing intro"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white" alt="FFmpeg"/>
+<img src="https://img.shields.io/badge/Python-1a1a1a?style=for-the-badge&logo=python&logoColor=ffd343" alt="Python"/>
+<img src="https://img.shields.io/badge/Real--ESRGAN-8b1a1a?style=for-the-badge" alt="Real-ESRGAN"/>
+<img src="https://img.shields.io/badge/RIFE-3d0c0c?style=for-the-badge" alt="RIFE"/>
+<img src="https://img.shields.io/badge/GFPGAN-1a0a0a?style=for-the-badge" alt="GFPGAN"/>
+<img src="https://img.shields.io/badge/License-MIT-f5e9e0?style=for-the-badge&labelColor=0d0d0d" alt="MIT License"/>
+
+</div>
+
+> **No fluff.** Every rule here exists because breaking it made a video worse. Distilled from open-source agent skills on GitHub, editor communities on Reddit, and real production workflows — into one practical, copy-paste-ready playbook.
 
 ---
 
-## 📚 Contents
+## 📚 The Guides
 
-| Guide | What you will learn |
-|---|---|
-| [01 · Beat Sync & Pacing](docs/01-beat-sync-and-pacing.md) | Detect real beats, snap cuts, pace by emotion |
-| [02 · Quality Pipeline](docs/02-quality-pipeline.md) | Denoise → upscale → sharpen, in the right order |
-| [03 · Transitions & Effects](docs/03-transitions-and-effects.md) | Whip pans, flash cuts, glow, emphasis zoom |
-| [04 · Colour Grading](docs/04-colour-grading.md) | Grade by emotion, not by preset name |
-| [05 · Captions](docs/05-captions.md) | Word-by-word karaoke captions that stay readable |
-| [06 · AI Video Generation](docs/06-ai-video-generation.md) | Character consistency without face drift |
-| [07 · Cinematic Shots](docs/07-cinematic-shots.md) | Shot size, angle, lens, composition |
-| [08 · 3D & Parallax Edits](docs/08-3d-parallax.md) | Turn one photo into a moving 3D shot |
-| [09 · Frame Generation & Upscaling](docs/09-frame-generation-upscaling.md) | RIFE, Real-ESRGAN, GFPGAN pipeline |
-| [10 · Highlight Extraction](docs/10-highlight-extraction.md) | Find the best clip in long footage automatically |
-| [11 · Cheat Sheet](docs/11-cheat-sheet.md) | One-page pre-flight checklist |
+| # | Guide | What you will learn |
+|:--:|---|---|
+| 01 | [**Beat Sync & Pacing**](docs/01-beat-sync-and-pacing.md) | Detect real beats, snap cuts, pace by emotion |
+| 02 | [**Quality Pipeline**](docs/02-quality-pipeline.md) | Denoise → upscale → sharpen, in the right order |
+| 03 | [**Transitions & Effects**](docs/03-transitions-and-effects.md) | Whip pans, flash cuts, glow, emphasis zoom |
+| 04 | [**Colour Grading**](docs/04-colour-grading.md) | Grade by emotion, not by preset name |
+| 05 | [**Captions**](docs/05-captions.md) | Word-by-word karaoke captions that stay readable |
+| 06 | [**AI Video Generation**](docs/06-ai-video-generation.md) | Character consistency without face drift |
+| 07 | [**Cinematic Shots**](docs/07-cinematic-shots.md) | Shot size, angle, lens, composition |
+| 08 | [**3D & Parallax Edits**](docs/08-3d-parallax.md) | Turn one photo into a moving 3D shot |
+| 09 | [**Frame Generation & Upscaling**](docs/09-frame-generation-upscaling.md) | RIFE, Real-ESRGAN, GFPGAN pipeline |
+| 10 | [**Highlight Extraction**](docs/10-highlight-extraction.md) | Find the best clip in long footage automatically |
+| 11 | [**Cheat Sheet**](docs/11-cheat-sheet.md) | One-page pre-flight checklist |
 
 ---
 
@@ -39,31 +52,39 @@ Built from studying open-source agent skills on GitHub, editor communities on Re
 
 ---
 
-## 🛠️ Reference Export Settings
+## 🛠️ Reference Export
 
 ```bash
 ffmpeg -i input.mp4 \
   -c:v libx264 -preset slow -crf 17 -pix_fmt yuv420p -r 30 \
   -c:a aac -b:a 192k -movflags +faststart \
-  output.mp4   # 1080×1920, 9:16
+  output.mp4   # 1080×1920 · 9:16 · −14 LUFS
 ```
 
-- **Canvas:** 1080×1920 (9:16) · **Frame rate:** 30 fps · **Loudness:** −14 LUFS
-- **Probe first, always:** `ffprobe -v error -show_entries format=duration,size:stream=codec_name,width,height,r_frame_rate -of json input.mp4`
+**Probe first, always:**
+
+```bash
+ffprobe -v error -show_entries format=duration,size:stream=codec_name,width,height,r_frame_rate -of json input.mp4
+```
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,ffmpeg,git,github&theme=dark" alt="Tools"/>
+
+</div>
 
 ---
 
 ## 🙏 Sources & Credits
 
-This playbook synthesizes lessons from open-source projects and communities, including:
-
-- Agent video-editing skills on GitHub (beat-sync, edit-choreography, video-editor, AI-Clipper, recut, media-os enhancement workflows)
-- AI video production skills (character consistency, camera language, prompting, realism)
-- Editor community consensus (r/videoediting and professional short-form guides)
-- Open models: Real-ESRGAN, RIFE, GFPGAN, Depth Anything, faster-whisper, librosa, PySceneDetect
+Synthesized from open-source projects and communities, including agent video-editing skills on GitHub (beat-sync, edit-choreography, video-editor, AI-Clipper, recut, media-os enhancement workflows), AI video production skills (character consistency, camera language, prompting, realism), editor community consensus (r/videoediting and professional short-form guides), and open models — Real-ESRGAN, RIFE, GFPGAN, Depth Anything, faster-whisper, librosa, PySceneDetect.
 
 All techniques are described in our own words. Check each project's license before reusing its code or models commercially.
 
-## 📄 License
+<div align="center">
 
-MIT — learn from it, build on it, ship better reels.
+### *Learn from it. Build on it. Ship better reels.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b1a1a,50:3d0c0c,100:0d0d0d&height=140&section=footer&animation=fadeIn" width="100%" alt="Footer"/>
+
+</div>
