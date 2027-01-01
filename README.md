@@ -36,6 +36,19 @@
 
 </div>
 
+<div align="center">
+
+### 📡 Live repo pulse — real-time, free GitHub API
+
+<img src="https://img.shields.io/github/repo-size/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=8b1a1a&labelColor=0d0d0d" alt="Repo size"/>
+<img src="https://img.shields.io/github/contributors/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=3d0c0c&labelColor=0d0d0d" alt="Contributors"/>
+<img src="https://img.shields.io/github/commit-activity/m/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=1a0a0a&labelColor=0d0d0d" alt="Commits per month"/>
+<img src="https://img.shields.io/github/issues/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=8b1a1a&labelColor=0d0d0d" alt="Open issues"/>
+<img src="https://img.shields.io/github/languages/top/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=3d0c0c&labelColor=0d0d0d" alt="Top language"/>
+<img src="https://img.shields.io/github/created-at/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=1a0a0a&labelColor=0d0d0d" alt="Created"/>
+
+</div>
+
 ---
 
 ## 📚 The Guides
