@@ -99,6 +99,7 @@
 | 20 | [**Copyright, Ethics & Accessibility**](docs/20-copyright-ethics-accessibility.md) | AI likeness, labelling, readable captions for everyone |
 | 21 | [**Mobile, Before/After & Pipeline**](docs/21-mobile-before-after-pipeline.md) | CapCut/InShot translation, full 30s test pipeline |
 | 22 | [**Motion Easing**](docs/22-motion-easing.md) | Exact cubic-bezier curves, durations, overshoot & stagger numbers |
+| 23 | [**Edits App + Trends**](docs/23-edits-app-and-trends.md) | Edits app steps, trending audio/effects/transitions Jan 2027 |
 
 ---
 
