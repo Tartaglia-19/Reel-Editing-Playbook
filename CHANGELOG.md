@@ -1,5 +1,6 @@
 # Changelog
 ## 2027-01-01 (later)
+- Plush Muse avatars v3 matching the real Muse character (cream fuzzy body, oval face inset, dot eyes, pink cheeks): six outfit variants, seamless random roaming, cache-busted filenames
 - Real Muse avatar characters (round mascot, not horses): six variants roaming on seamless random paths in README strip and banner; landing page Muses roam randomly via JS
 - Muse mascot variants: normal, knight (sword + armour), Instagram, YouTube, GitHub and editor (clapper), each animated differently, on README strip and landing page
 - Kage mascot: animated Muse avatar horse running across the README banner and landing page

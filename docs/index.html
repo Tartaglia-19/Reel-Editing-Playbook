@@ -46,7 +46,7 @@ footer{color:#5F6B84;font-size:12px;text-align:center;margin-top:32px;letter-spa
 <h1>HXR<span>SH</span></h1><div class="handle">@harshdiddy</div>
 <p class="bio"><span id="typed"></span><span class="caret"></span></p>
 <div class="marquee" aria-hidden="true"><div>EDITING ✦ DIRECTING ✦ AI GENERATION ✦ SERIES ✦ SOUND ✦ CAPTIONS ✦ RETENTION ✦ EDITING ✦ DIRECTING ✦ AI GENERATION ✦ SERIES ✦ SOUND ✦ CAPTIONS ✦ RETENTION ✦&nbsp;</div></div>
-<div class="muses reveal"><img src="muses-v2.svg" alt="Meet the Muses — six animated avatar variants"></div>
+<div class="muses reveal"><img src="muses-v3.svg" alt="Meet the Muses — six animated avatar variants"></div>
 <div class="stats reveal">
 <div class="stat"><b id="stars">–</b><span>Stars</span></div>
 <div class="stat"><b id="forks">–</b><span>Forks</span></div>
@@ -57,17 +57,21 @@ footer{color:#5F6B84;font-size:12px;text-align:center;margin-top:32px;letter-spa
 <a class="card reveal" href="https://github.com/Tartaglia-19"><div class="tag">Build</div><h2>🐙 GitHub — Tartaglia-19</h2><p>Everything we build with AI, in the open.</p></a>
 <footer>BUILT WITH KAGE · WABI-SABI</footer></div>
 
-<svg width="0" height="0" style="position:absolute"><defs><g id="museChar">
-<ellipse cx="-20" cy="50" rx="15" ry="8" fill="var(--a,#FF8A3D)"/><ellipse cx="22" cy="50" rx="15" ry="8" fill="var(--a,#FF8A3D)"/>
-<path d="M-44 8 Q-66 22 -58 40" stroke="var(--b,#FFD9A0)" stroke-width="15" stroke-linecap="round" fill="none"/>
-<path d="M44 8 Q66 -4 62 -26" stroke="var(--b,#FFD9A0)" stroke-width="15" stroke-linecap="round" fill="none"/>
-<path d="M0 -66 Q4 -86 18 -92" stroke="var(--a,#FF8A3D)" stroke-width="5" fill="none" stroke-linecap="round"/>
-<path d="M18 -104 l4 9 9 1 -7 6 2 9 -8 -5 -8 5 2 -9 -7 -6 9 -1 Z" fill="var(--a,#FF8A3D)"/>
-<path d="M0 -64 C40 -64 56 -34 56 2 C56 38 34 54 0 54 C-34 54 -56 38 -56 2 C-56 -34 -40 -64 0 -64Z" fill="var(--b,#FFD9A0)"/>
-<ellipse cx="-17" cy="-18" rx="8" ry="11" fill="#141A2E"/><ellipse cx="17" cy="-18" rx="8" ry="11" fill="#141A2E"/>
-<circle cx="-14" cy="-22" r="2.6" fill="#fff"/><circle cx="20" cy="-22" r="2.6" fill="#fff"/>
-<path d="M-13 4 Q0 17 13 4" stroke="#141A2E" stroke-width="5" fill="none" stroke-linecap="round"/>
-<circle cx="-32" cy="2" r="8" fill="#FF9E9E" opacity=".75"/><circle cx="32" cy="2" r="8" fill="#FF9E9E" opacity=".75"/>
+<svg width="0" height="0" style="position:absolute"><defs>
+<radialGradient id="furG" cx=".42" cy=".34" r=".85"><stop offset="0" stop-color="#FBF1DE"/><stop offset=".62" stop-color="#F1DFC0"/><stop offset="1" stop-color="#DEC39B"/></radialGradient>
+<radialGradient id="faceG" cx=".5" cy=".42" r=".75"><stop offset="0" stop-color="#FFF9EE"/><stop offset="1" stop-color="#F7E7CC"/></radialGradient>
+<g id="museChar">
+<ellipse cx="0" cy="70" rx="36" ry="7" fill="#000" opacity=".35"/>
+<ellipse cx="-19" cy="64" rx="14" ry="8" fill="#E9D3AC"/><ellipse cx="20" cy="64" rx="14" ry="8" fill="#E9D3AC"/>
+<path d="M-42 6 Q-64 18 -56 40 Q-50 50 -40 44 Q-34 26 -36 12 Z" fill="url(#furG)"/>
+<path d="M42 6 Q64 -6 60 -30 Q56 -40 46 -34 Q38 -16 38 4 Z" fill="url(#furG)"/>
+<path d="M0 -70 C34 -70 48 -44 48 -8 C48 34 34 66 0 66 C-34 66 -48 34 -48 -8 C-48 -44 -34 -70 0 -70Z" fill="url(#furG)"/>
+<path d="M-45 30 Q0 48 45 30 L42 62 Q0 74 -42 62 Z" fill="var(--a,#2E7D8C)"/>
+<ellipse cx="0" cy="-30" rx="33" ry="31" fill="url(#faceG)" stroke="#E4CCA2" stroke-width="2"/>
+<ellipse cx="-21" cy="-18" rx="7" ry="4.6" fill="#F6A8A0" opacity=".65"/>
+<ellipse cx="21" cy="-18" rx="7" ry="4.6" fill="#F6A8A0" opacity=".65"/>
+<circle cx="-12" cy="-32" r="3.6" fill="#2B2118"/><circle cx="12" cy="-32" r="3.6" fill="#2B2118"/>
+<path d="M-5 -20 Q0 -15.5 5 -20" stroke="#6B5540" stroke-width="2.6" fill="none" stroke-linecap="round"/>
 </g></defs></svg>
 <div id="roamers" aria-hidden="true"></div>
 <script>
@@ -96,10 +100,10 @@ ctx.beginPath();ctx.arc(p.x+Math.sin(t/1400+p.ph)*8,p.y,p.r,0,6.28);
 ctx.fillStyle=`rgba(255,180,84,${p.o*(0.6+0.4*Math.sin(t/700+p.ph))})`;ctx.fill()}requestAnimationFrame(draw)})(0);
 </script><script>
 (function(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-const variants=[['#FFD9A0','#FF8A3D','✦'],['#DCE6F2','#FFD60A','⚔️'],['#FFC7DD','#D62976','📸'],['#FFD9A0','#FF0033','▶️'],['#3A4767','#7EE0A3','🐙'],['#C9F2E4','#FFB454','🎬']];
+const variants=[['#F1DFC0','#2E7D8C','🎧'],['#F1DFC0','#8496B2','⚔️'],['#F1DFC0','#D62976','📸'],['#F1DFC0','#FF0033','▶️'],['#F1DFC0','#232B3D','🐙'],['#F1DFC0','#173F35','🎬']];
 const box=document.getElementById('roamers');
 variants.forEach(function(v,i){const d=document.createElement('div');d.className='roamer';
-d.innerHTML='<div class="bob"><svg viewBox="-80 -115 160 180" style="--b:'+v[0]+';--a:'+v[1]+'"><use href="#museChar"/></svg></div><span class="badge">'+v[2]+'</span>';
+d.innerHTML='<div class="bob"><svg viewBox="-72 -82 144 162" style="--b:'+v[0]+';--a:'+v[1]+'"><use href="#museChar"/></svg></div><span class="badge">'+v[2]+'</span>';
 box.appendChild(d);
 let x=Math.random()*(innerWidth-120),y=Math.random()*(innerHeight-160),tx=x,ty=y,sp=.6+Math.random()*1.1;
 function pick(){tx=Math.random()*(innerWidth-120);ty=Math.random()*(innerHeight-160);}
