@@ -103,6 +103,7 @@
 | 24 | [**Visual Mastery Curriculum**](docs/24-visual-mastery-curriculum.md) | 17-part filmmaking curriculum, honest gap assessment, staged module plan |
 | 25 | [**Photography & Optics**](docs/25-photography-and-optics.md) | Exposure stops, focal length, crop factor, depth of field, diffraction, 180° shutter |
 | 26 | [**Free Local Production Tools**](docs/26-free-local-production-tools.md) | CPU-verified Blender/rembg/depth/whisper/Piper stack, honest GPU limits |
+| 27 | [**Lighting Science**](docs/27-lighting-science.md) | Ratios, inverse-square falloff, softness, patterns, colour temperature, CRI/TLCI |
 
 ---
 
