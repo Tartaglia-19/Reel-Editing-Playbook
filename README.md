@@ -106,6 +106,7 @@
 | 27 | [**Lighting Science**](docs/27-lighting-science.md) | Ratios, inverse-square falloff, softness, patterns, colour temperature, CRI/TLCI |
 | 28 | [**Series Production**](docs/28-series-production.md) | Show bible, season arc, cliffhanger chain, voice lock, AI series pipeline, quality gates |
 | 29 | [**Hashtags and Caption SEO**](docs/29-hashtags-and-caption-seo.md) | 5-tag cap, niche vs generic, caption keywords, sends per reach, per-format recipes |
+| 30 | [**Directing and Film Language**](docs/30-directing-and-film-language.md) | 180°/30° rules, eyelines, blocking, coverage order, match on action |
 
 ---
 
