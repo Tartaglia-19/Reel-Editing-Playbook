@@ -8,3 +8,9 @@
 - India prime window commonly 19:00-22:00 IST weekdays; test your own audience
 - Safe zones 1080x1920: keep text below 270px top, above 340px bottom
 - Loudness -14 LUFS integrated, true peak -1 dBTP
+
+---
+
+## Methodology & confidence
+
+Benchmarks here mix (a) platform-published ranking signals, (b) large-sample creator studies cited inline with sample sizes where available, and (c) practitioner observation from real account data. Where a number has no traceable sample, it is labelled consensus/unverified in the README verification note. Treat all thresholds as directional: judge your own formats by medians over 10+ posts (guide 18), not by these numbers alone. Last reviewed: January 2027.

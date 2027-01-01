@@ -1,0 +1,2 @@
+# Optional: beat_detect.py uses librosa when present, BPM-grid fallback otherwise.
+librosa>=0.10

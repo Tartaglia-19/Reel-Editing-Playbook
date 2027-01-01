@@ -28,3 +28,10 @@ The orienting response to a novel stimulus fades within 3–5 identical exposure
 
 ## Apply it
 Hook = interrupt + gap + stake in <5s. One chunk per scene. Motion/face first, text second. Vary interrupts, keep template consistent. Pay off small loops while the big loop stays open. End where you began so the loop re-fires the orienting response.
+
+---
+
+## Sources & confidence
+
+Established findings (primary literature): Loewenstein (1994) information-gap theory of curiosity; reward-prediction-error dopamine (Schultz et al., 1997); working memory ~4 chunks (Cowan, 2001); Zeigarnik effect (1927) for open loops; processing fluency (Reber et al., 2004).
+Practitioner observations (labelled as such in this guide): first-500ms salience ordering, 3-5 exposure habituation in feeds, hook structure timings. These are editing heuristics consistent with the literature, not measured constants. Last reviewed: January 2027.
