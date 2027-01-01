@@ -19,6 +19,8 @@
 
 <img src="assets/waveform.svg" width="100%" alt="Animated audio waveform"/>
 
+<img src="assets/mascots.svg" width="100%" alt="Meet the Muses — six animated avatar variants"/>
+
 </div>
 
 > **A living playbook for short-form video and visual production** — editing, directing, photography, lighting, colour, motion graphics, VFX, sound, AI generation, series production, captions, hashtags and retention psychology for Instagram Reels, TikTok and YouTube Shorts. Written so a human can learn it and an AI agent can execute it. It grows by research, production and honest post-mortems: what is **known**, what can be **executed**, and what has actually been **tested** are kept separate — reading is never claimed as mastery.
