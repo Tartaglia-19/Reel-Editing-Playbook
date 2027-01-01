@@ -91,7 +91,7 @@ ffprobe -v error -show_entries format=duration,size:stream=codec_name,width,heig
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,ffmpeg,git,github&theme=dark" alt="Tools"/>
+<img src="https://skillicons.dev/icons?i=python,git,github,vscode&theme=dark" alt="Tools"/>
 
 </div>
 
