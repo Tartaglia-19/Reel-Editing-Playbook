@@ -99,6 +99,7 @@
 | Image quality & tools: denoise/upscale, frame generation, FFmpeg, free local stack | 02, 09, 16, 26 | Tested locally, limits stated |
 | AI generation & consistency: prompting, character lock, 3D/parallax, highlights | 06, 08, 10, 17 | Researched + partly tested |
 | AI generation bulk (Stage 5): verified video/image model matrices, LoRA/adapters/ControlNet, prompting/production/disclosure | 35–38 | Theory documented, assignments pending |
+| Colour & sound bulk (Stage 6): colour science, grading workflow/looks, sound design/scoring, platform colour+sound | 39–42 | Theory documented, assignments pending |
 | Filmmaking foundations: photography/optics, lighting, directing/film language | 24, 25, 27, 30 | Theory documented, assignments pending |
 | Post-production bulk: editing theory, VFX/compositing, motion graphics, sound | 31–34 | Theory documented, assignments pending |
 | Series & publishing: show bible, voice lock, platforms, copyright/ethics/accessibility | 19, 20, 28 | Applied to a live series |
@@ -150,6 +151,10 @@ The full staged curriculum and honest gap assessment live in [Guide 24](docs/24-
 | 36 | [**AI Image Models — Verified**](docs/36-ai-image-models-verified.md) | Nano Banana 3, Midjourney V9, FLUX 3.1, GPT Image 2.6, Ideogram, Recraft, SD 3.5 |
 | 37 | [**AI Consistency Systems**](docs/37-ai-consistency-systems.md) | Character bible, LoRA training numbers, adapters, ControlNet, defect repair, QC |
 | 38 | [**AI Prompting & Production**](docs/38-ai-prompting-and-production.md) | Per-model prompting, V2V/inpaint/extend, cost per accepted second, disclosure, open-source limits |
+| 39 | [**Colour Science**](docs/39-colour-science.md) | Primaries/white/transfer, gamuts, gamma, PQ/HLG/HDR metadata, log grey values, LUTs, ACES/RCM, scopes |
+| 40 | [**Colour Grading Workflow**](docs/40-colour-grading-workflow.md) | Correction before look, hero shot matching, secondaries, skin line, print emulation, halation/grain, FFmpeg grades |
+| 41 | [**Sound Design & Scoring**](docs/41-sound-design-and-scoring.md) | Motifs, silence, tension, psychoacoustics, Atmos/binaural, lip-sync tolerance, scoring, ducking, stems |
+| 42 | [**Colour + Sound on Platforms**](docs/42-colour-sound-platforms.md) | Compression/banding, HDR per platform, phone displays, WCAG/CVD captions, colour psychology evidence, Edits app |
 
 ---
 
