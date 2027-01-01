@@ -69,6 +69,10 @@
 | 12 | [**AI Content Director**](docs/12-ai-content-director.md) | Attention psychology, hooks, retention mechanics |
 | 13 | [**How the Human Brain Watches**](docs/13-human-brain.md) | Prediction, curiosity, salience, cognitive load |
 | 14 | [**Teach Your AI to Edit**](docs/14-teach-your-ai.md) | The feedback loop that trains an agent's taste |
+| 15 | [**Data & Benchmarks**](docs/15-data-benchmarks.md) | Retention, share-rate, caption/hashtag numbers |
+| 16 | [**FFmpeg Recipes**](docs/16-ffmpeg-recipes.md) | Copy-paste commands, beat math, export |
+| 17 | [**Prompt Library**](docs/17-prompt-library.md) | Generic AI shot/motion prompt templates |
+| 18 | [**Retention Math**](docs/18-retention-math.md) | Judge formats by medians, share rate |
 
 ---
 
