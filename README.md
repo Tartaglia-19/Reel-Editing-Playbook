@@ -84,21 +84,37 @@
 | 16 | [**FFmpeg Recipes**](docs/16-ffmpeg-recipes.md) | Copy-paste commands, beat math, export |
 | 17 | [**Prompt Library**](docs/17-prompt-library.md) | Generic AI shot/motion prompt templates |
 | 18 | [**Retention Math**](docs/18-retention-math.md) | Judge formats by medians, share rate |
+| 19 | [**Audio & Platforms**](docs/19-audio-and-platforms.md) | LUFS, ducking, SFX timing, IG/TikTok/Shorts cheat sheets |
+| 20 | [**Copyright, Ethics & Accessibility**](docs/20-copyright-ethics-accessibility.md) | AI likeness, labelling, readable captions for everyone |
+| 21 | [**Mobile, Before/After & Pipeline**](docs/21-mobile-before-after-pipeline.md) | CapCut/InShot translation, full 30s test pipeline |
 
 ---
 
 ## ⚡ The 10 Rules That Matter Most
 
-1. **First frame is a promise.** Face, motion, or contrast — never a slow fade or logo.
-2. **Cut on the beat, but not every beat.** Beat cuts land harder when used sparingly.
-3. **Scale before you zoom.** Source at 2160×3840 before `zoompan`, or the zoom goes soft and jittery.
-4. **Denoise before you upscale.** Upscaling a noisy source gives you HD noise.
-5. **Hard cuts are the default.** 90% of cuts. Transitions are seasoning, not the meal.
-6. **Motion must ease.** Accelerate and decelerate. Linear glide reads as amateur.
-7. **Stills before video.** In AI generation, approve the first frame as an image before animating it.
-8. **One motion per AI clip.** One subject motion + one camera motion, maximum.
-9. **Text lives in the safe zone.** 270px from the top, 340px from the bottom, off faces.
-10. **End where you began.** A loop that flows into the opening earns rewatches.
+| # | Rule | Common failure | Consequence |
+|:--:|---|---|---|
+| 1 | **First frame is a promise.** Face, motion, or contrast. | Slow fade / logo intro | Thumb never stops |
+| 2 | **Cut on the beat, not every beat.** | Cutting on every kick | Rhythm turns to noise |
+| 3 | **Scale before you zoom** (2160×3840 before `zoompan`). | Zooming a 720p source | Soft, jittery push-in |
+| 4 | **Denoise before you upscale.** | Upscaling raw noisy footage | HD noise |
+| 5 | **Hard cuts are the default** (90%). | Transition on every cut | Seasoning becomes the meal |
+| 6 | **Motion must ease.** | Linear glide | Reads as amateur |
+| 7 | **Stills before video** in AI generation. | Text-to-video direct | Face drift |
+| 8 | **One motion per AI clip** (+ one camera move). | Three actions at once | Melted hands, breathing walls |
+| 9 | **Text lives in the safe zone** (270px top, 340px bottom). | Text under platform UI | Unreadable when it matters |
+| 10 | **End where you began.** | Dead final 2 seconds | No loop, no rewatch boost |
+
+## 🚩 Red Flags — What Gets You Suppressed
+
+- Other-platform watermarks baked into the file
+- Raw reposts with no transformation (border + credit is not transformation)
+- Engagement-bait text ("comment YES", "tag 3 friends")
+- Unlabelled photorealistic AI people or voices
+- Copyrighted audio baked in outside the platform library
+- Loudness far from -14 LUFS, text outside safe zones, faces covered
+
+Full detail: [Guide 19](docs/19-audio-and-platforms.md) · [Guide 20](docs/20-copyright-ethics-accessibility.md)
 
 ---
 
