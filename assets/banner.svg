@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Reel Editing Playbook">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070B18"/><stop offset=".55" stop-color="#0D1426"/><stop offset="1" stop-color="#101A33"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FFB454" stop-opacity=".55"/><stop offset=".55" stop-color="#FF8A3D" stop-opacity=".16"/><stop offset="1" stop-color="#FF8A3D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line" x1="0" x2="1"><stop offset="0" stop-color="#FFB454"/><stop offset="1" stop-color="#FFD60A"/></linearGradient>
+  </defs>
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <circle cx="1040" cy="70" r="260" fill="url(#glow)"/>
+  <circle cx="150" cy="300" r="200" fill="url(#glow)" opacity=".55"/>
+  <g fill="#9AA3B8" opacity=".5">
+    <circle cx="180" cy="62" r="2"/><circle cx="320" cy="40" r="1.6"/><circle cx="900" cy="48" r="2"/><circle cx="1120" cy="150" r="1.6"/><circle cx="760" cy="66" r="1.4"/><circle cx="540" cy="36" r="1.4"/>
+  </g>
+  <g transform="translate(640,74)">
+    <circle r="17" fill="none" stroke="#FFB454" stroke-width="2.5"/>
+    <circle r="5" fill="#FFD60A"/>
+    <path d="M-30 14 Q0 -22 30 14" fill="none" stroke="#F2EEE6" stroke-width="2.5" stroke-linecap="round" opacity=".85"/>
+  </g>
+  <text x="640" y="158" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="3" fill="#F2EEE6">REEL EDITING PLAYBOOK</text>
+  <rect x="540" y="182" width="200" height="3" rx="1.5" fill="url(#line)"/>
+  <text x="640" y="222" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="19" letter-spacing="4" fill="#9AA3B8">EDITING · DIRECTING · AI GENERATION · SERIES · SOUND</text>
+  <text x="640" y="262" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" letter-spacing="2" fill="#FFB454">A LIVING PLAYBOOK FOR HUMANS AND AI AGENTS</text>
+</svg>

@@ -1,21 +1,21 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,35:1a0a0a,65:3d0c0c,100:8b1a1a&height=260&section=header&text=REEL%20EDITING%20PLAYBOOK&fontSize=52&fontColor=f5e9e0&fontAlignY=38&desc=editing%20%C2%B7%20directing%20%C2%B7%20AI%20generation%20%C2%B7%20series%20%C2%B7%20sound&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Reel Editing Playbook"/>
+<img src="assets/banner.svg" width="100%" alt="Reel Editing Playbook"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=E8B4A0&center=true&vCenter=true&width=720&lines=Everything+an+AI+agent+learned+about+viral+edits;Cut+on+the+beat.+Grade+by+emotion.;Stills+before+video.+Face+never+drifts.;Denoise+before+you+upscale.;End+where+you+began.+Loop+forever." alt="Typing intro"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=FFB454&center=true&vCenter=true&width=720&lines=Everything+an+AI+agent+learned+about+viral+edits;Cut+on+the+beat.+Grade+by+emotion.;Stills+before+video.+Face+never+drifts.;Denoise+before+you+upscale.;End+where+you+began.+Loop+forever." alt="Typing intro"/>
 
 <br/>
 
-<img src="https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white" alt="FFmpeg"/>
-<img src="https://img.shields.io/badge/Python-1a1a1a?style=for-the-badge&logo=python&logoColor=ffd343" alt="Python"/>
-<img src="https://img.shields.io/badge/Real--ESRGAN-8b1a1a?style=for-the-badge" alt="Real-ESRGAN"/>
-<img src="https://img.shields.io/badge/RIFE-3d0c0c?style=for-the-badge" alt="RIFE"/>
-<img src="https://img.shields.io/badge/GFPGAN-1a0a0a?style=for-the-badge" alt="GFPGAN"/>
-<img src="https://img.shields.io/badge/License-MIT-f5e9e0?style=for-the-badge&labelColor=0d0d0d" alt="MIT License"/>
+<img src="https://img.shields.io/badge/FFmpeg-0D1426?style=for-the-badge&logo=ffmpeg&logoColor=FFB454" alt="FFmpeg"/>
+<img src="https://img.shields.io/badge/Python-0D1426?style=for-the-badge&logo=python&logoColor=ffd343" alt="Python"/>
+<img src="https://img.shields.io/badge/Real--ESRGAN-14203D?style=for-the-badge" alt="Real-ESRGAN"/>
+<img src="https://img.shields.io/badge/RIFE-0D1426?style=for-the-badge" alt="RIFE"/>
+<img src="https://img.shields.io/badge/GFPGAN-14203D?style=for-the-badge" alt="GFPGAN"/>
+<img src="https://img.shields.io/badge/License-MIT-FFB454?style=for-the-badge&labelColor=070B18" alt="MIT License"/>
 
 </div>
 
-"> **A living playbook for short-form video and visual production** — editing, directing, photography, lighting, colour, motion graphics, VFX, sound, AI generation, series production, captions, hashtags and retention psychology for Instagram Reels, TikTok and YouTube Shorts. Written so a human can learn it and an AI agent can execute it. It grows by research, production and honest post-mortems: what is **known**, what can be **executed**, and what has actually been **tested** are kept separate — reading is never claimed as mastery.
+> **A living playbook for short-form video and visual production** — editing, directing, photography, lighting, colour, motion graphics, VFX, sound, AI generation, series production, captions, hashtags and retention psychology for Instagram Reels, TikTok and YouTube Shorts. Written so a human can learn it and an AI agent can execute it. It grows by research, production and honest post-mortems: what is **known**, what can be **executed**, and what has actually been **tested** are kept separate — reading is never claimed as mastery.
 
 ## 🧭 Pick your route (don't read everything)
 
@@ -31,20 +31,20 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2200&pause=700&color=FFD23C&center=true&vCenter=true&width=640&lines=Hook+%3D+interrupt+%2B+gap+%2B+stake;Surprise+gets+the+glance.+Relevance+keeps+it.;One+idea+per+scene.+Brain+holds+4+chunks.;Star+the+repo.+Teach+your+AI." alt="Brain rules typing"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2200&pause=700&color=FFD60A&center=true&vCenter=true&width=640&lines=Hook+%3D+interrupt+%2B+gap+%2B+stake;Surprise+gets+the+glance.+Relevance+keeps+it.;One+idea+per+scene.+Brain+holds+4+chunks.;Star+the+repo.+Teach+your+AI." alt="Brain rules typing"/>
 
 <br/>
 
-<img src="https://img.shields.io/github/stars/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=8b1a1a&labelColor=0d0d0d" alt="Stars"/>
-<img src="https://img.shields.io/github/forks/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=3d0c0c&labelColor=0d0d0d" alt="Forks"/>
-<img src="https://img.shields.io/github/last-commit/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=1a0a0a&labelColor=0d0d0d" alt="Last commit"/>
-<img src="https://komarev.com/ghpvc/?username=Tartaglia-19&label=PROFILE+VIEWS&color=8b1a1a&style=for-the-badge" alt="Profile views"/>
+<img src="https://img.shields.io/github/stars/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=FFB454&labelColor=070B18" alt="Stars"/>
+<img src="https://img.shields.io/github/forks/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=2A3A5F&labelColor=070B18" alt="Forks"/>
+<img src="https://img.shields.io/github/last-commit/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=14203D&labelColor=070B18" alt="Last commit"/>
+<img src="https://komarev.com/ghpvc/?username=Tartaglia-19&label=PROFILE+VIEWS&color=FFB454&style=for-the-badge" alt="Profile views"/>
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tartaglia-19&theme=react-dark&bg_color=0d0d0d&color=e8b4a0&line=8b1a1a&point=ffd23c&area=true&hide_border=true" width="100%" alt="Contribution activity graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tartaglia-19&theme=react-dark&bg_color=070B18&color=F2EEE6&line=FFB454&point=FFD60A&area=true&hide_border=true" width="100%" alt="Contribution activity graph"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Tartaglia-19&theme=dark&background=0d0d0d&ring=8b1a1a&fire=ffd23c&currStreakLabel=e8b4a0&hide_border=true" alt="GitHub streak"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Tartaglia-19&theme=dark&background=070B18&ring=FFB454&fire=FFD60A&currStreakLabel=F2EEE6&hide_border=true" alt="GitHub streak"/>
 
 </div>
 
@@ -52,19 +52,19 @@
 
 ### 📡 Live repo pulse — real-time, free GitHub API
 
-<img src="https://img.shields.io/github/repo-size/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=8b1a1a&labelColor=0d0d0d" alt="Repo size"/>
-<img src="https://img.shields.io/github/contributors/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=3d0c0c&labelColor=0d0d0d" alt="Contributors"/>
-<img src="https://img.shields.io/github/commit-activity/m/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=1a0a0a&labelColor=0d0d0d" alt="Commits per month"/>
-<img src="https://img.shields.io/github/issues/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=8b1a1a&labelColor=0d0d0d" alt="Open issues"/>
-<img src="https://img.shields.io/github/languages/top/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=3d0c0c&labelColor=0d0d0d" alt="Top language"/>
-<img src="https://img.shields.io/github/created-at/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=1a0a0a&labelColor=0d0d0d" alt="Created"/>
+<img src="https://img.shields.io/github/repo-size/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=FFB454&labelColor=070B18" alt="Repo size"/>
+<img src="https://img.shields.io/github/contributors/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=2A3A5F&labelColor=070B18" alt="Contributors"/>
+<img src="https://img.shields.io/github/commit-activity/m/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=14203D&labelColor=070B18" alt="Commits per month"/>
+<img src="https://img.shields.io/github/issues/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=FFB454&labelColor=070B18" alt="Open issues"/>
+<img src="https://img.shields.io/github/languages/top/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=2A3A5F&labelColor=070B18" alt="Top language"/>
+<img src="https://img.shields.io/github/created-at/Tartaglia-19/Reel-Editing-Playbook?style=for-the-badge&color=14203D&labelColor=070B18" alt="Created"/>
 
 </div>
 
 <div align="center">
 
 <a href="https://www.instagram.com/harshdiddy/">
-<img src="https://img.shields.io/badge/Instagram-%40harshdiddy-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @harshdiddy"/>
+<img src="https://img.shields.io/badge/Instagram-%40harshdiddy-14203D?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @harshdiddy"/>
 </a>
 
 ### 📸 Follow the creator: [@harshdiddy on Instagram](https://www.instagram.com/harshdiddy/)
@@ -205,7 +205,7 @@ All techniques are described in our own words. Check each project's license befo
 
 ### *Learn from it. Build on it. Ship better reels.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b1a1a,50:3d0c0c,100:0d0d0d&height=140&section=footer&animation=fadeIn" width="100%" alt="Footer"/>
+<img src="assets/banner.svg" width="100%" alt="Reel Editing Playbook"/>
 
 </div>
 
