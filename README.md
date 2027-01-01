@@ -104,6 +104,7 @@
 | 25 | [**Photography & Optics**](docs/25-photography-and-optics.md) | Exposure stops, focal length, crop factor, depth of field, diffraction, 180° shutter |
 | 26 | [**Free Local Production Tools**](docs/26-free-local-production-tools.md) | CPU-verified Blender/rembg/depth/whisper/Piper stack, honest GPU limits |
 | 27 | [**Lighting Science**](docs/27-lighting-science.md) | Ratios, inverse-square falloff, softness, patterns, colour temperature, CRI/TLCI |
+| 28 | [**Series Production**](docs/28-series-production.md) | Show bible, season arc, cliffhanger chain, voice lock, AI series pipeline, quality gates |
 
 ---
 
