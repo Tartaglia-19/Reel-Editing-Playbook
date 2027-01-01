@@ -35,6 +35,8 @@
 | 10 | [**Highlight Extraction**](docs/10-highlight-extraction.md) | Find the best clip in long footage automatically |
 | 11 | [**Cheat Sheet**](docs/11-cheat-sheet.md) | One-page pre-flight checklist |
 | 12 | [**AI Content Director**](docs/12-ai-content-director.md) | Attention psychology, hooks, retention mechanics |
+| 13 | [**How the Human Brain Watches**](docs/13-human-brain.md) | Prediction, curiosity, salience, cognitive load |
+| 14 | [**Teach Your AI to Edit**](docs/14-teach-your-ai.md) | The feedback loop that trains an agent's taste |
 
 ---
 
