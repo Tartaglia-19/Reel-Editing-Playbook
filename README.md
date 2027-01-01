@@ -11,6 +11,7 @@
 <img src="https://img.shields.io/badge/Real--ESRGAN-8b1a1a?style=for-the-badge" alt="Real-ESRGAN"/>
 <img src="https://img.shields.io/badge/RIFE-3d0c0c?style=for-the-badge" alt="RIFE"/>
 <img src="https://img.shields.io/badge/GFPGAN-1a0a0a?style=for-the-badge" alt="GFPGAN"/>
+<img src="https://github.com/Tartaglia-19/Reel-Editing-Playbook/actions/workflows/ci.yml/badge.svg" alt="CI"/>
 <img src="https://img.shields.io/badge/License-MIT-f5e9e0?style=for-the-badge&labelColor=0d0d0d" alt="MIT License"/>
 
 </div>
