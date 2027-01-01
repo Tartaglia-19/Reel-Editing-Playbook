@@ -102,6 +102,7 @@
 | 23 | [**Edits App + Trends**](docs/23-edits-app-and-trends.md) | Edits app steps, trending audio/effects/transitions Jan 2027 |
 | 24 | [**Visual Mastery Curriculum**](docs/24-visual-mastery-curriculum.md) | 17-part filmmaking curriculum, honest gap assessment, staged module plan |
 | 25 | [**Photography & Optics**](docs/25-photography-and-optics.md) | Exposure stops, focal length, crop factor, depth of field, diffraction, 180° shutter |
+| 26 | [**Free Local Production Tools**](docs/26-free-local-production-tools.md) | CPU-verified Blender/rembg/depth/whisper/Piper stack, honest GPU limits |
 
 ---
 
