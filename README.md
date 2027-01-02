@@ -114,26 +114,26 @@ The full staged curriculum and honest gap assessment live in [Guide 24](docs/24-
 
 | # | Guide | What you will learn |
 |:--:|---|---|
-| 01 | [**Beat Sync & Pacing**](docs/01-beat-sync-and-pacing.md) | Detect real beats, snap cuts, pace by emotion |
-| 02 | [**Quality Pipeline**](docs/02-quality-pipeline.md) | Denoise → upscale → sharpen, in the right order |
-| 03 | [**Transitions & Effects**](docs/03-transitions-and-effects.md) | Whip pans, flash cuts, glow, emphasis zoom |
+| 01 | [**Beat Sync & Pacing**](docs/01-beat-sync-and-pacing.md) | Beat/bar/frame maths, librosa verification, sync tolerances, pacing by function |
+| 02 | [**Quality Pipeline**](docs/02-quality-pipeline.md) | 11-stage repair pipeline: probe, stabilise, denoise, scale, grade, sharpen, grain, encode, QC |
+| 03 | [**Transitions & Effects**](docs/03-transitions-and-effects.md) | Frame counts at 24/25/30fps, helps-vs-harms decision table, FFmpeg/Edits recipes, flash safety |
 | 04 | [**Colour Grading**](docs/04-colour-grading.md) | Practical quick reference: 10 emotion→look FFmpeg recipes, LUT strength, halation, skin protection, phone proofing |
 | 05 | [**Captions**](docs/05-captions.md) | Practical caption system: word timing, CPS maths, full ASS karaoke spec, safe box, contrast, QA |
 | 06 | [**AI Video Generation**](docs/06-ai-video-generation.md) | Character consistency without face drift |
-| 07 | [**Cinematic Shots**](docs/07-cinematic-shots.md) | Shot size, angle, lens, composition |
-| 08 | [**3D & Parallax Edits**](docs/08-3d-parallax.md) | Turn one photo into a moving 3D shot |
-| 09 | [**Frame Generation & Upscaling**](docs/09-frame-generation-upscaling.md) | RIFE, Real-ESRGAN, GFPGAN pipeline |
-| 10 | [**Highlight Extraction**](docs/10-highlight-extraction.md) | Find the best clip in long footage automatically |
-| 11 | [**Cheat Sheet**](docs/11-cheat-sheet.md) | One-page pre-flight checklist |
-| 12 | [**AI Content Director**](docs/12-ai-content-director.md) | Attention psychology, hooks, retention mechanics |
-| 13 | [**How the Human Brain Watches**](docs/13-human-brain.md) | Prediction, curiosity, salience, cognitive load |
-| 14 | [**Teach Your AI to Edit**](docs/14-teach-your-ai.md) | The feedback loop that trains an agent's taste |
+| 07 | [**Cinematic Shots**](docs/07-cinematic-shots.md) | Full shot ladder, angle magnitudes, lens/aperture framing decisions, 9:16 translation, shot-spec line |
+| 08 | [**3D & Parallax Edits**](docs/08-3d-parallax.md) | Parallax maths, depth-map licences, homography cards, failure/fix table, camera presets |
+| 09 | [**Frame Generation & Upscaling**](docs/09-frame-generation-upscaling.md) | RIFE/FILM, Real-ESRGAN/SeedVR2, face restore, artefact taxonomy, licences, VMAF limits |
+| 10 | [**Highlight Extraction**](docs/10-highlight-extraction.md) | Scene/audio/transcript scoring, merge+NMS mechanics, face-tracked 9:16 reframe, calibration |
+| 11 | [**Cheat Sheet**](docs/11-cheat-sheet.md) | Dense pre-flight tables: hook/edit/captions/sound/colour/export/QC, decision shortcuts, 60-min budget |
+| 12 | [**AI Content Director**](docs/12-ai-content-director.md) | Official platform signals, 100-point hook rubric, retention-curve diagnosis, myth rejection |
+| 13 | [**How the Human Brain Watches**](docs/13-human-brain.md) | Prediction, curiosity evidence, dopamine corrected, working memory, Zeigarnik meta-analysis |
+| 14 | [**Teach Your AI to Edit**](docs/14-teach-your-ai.md) | Reference brief + correction templates, prediction log, evaluation gates, instruction-file structure |
 | 15 | [**Data & Benchmarks**](docs/15-data-benchmarks.md) | Retention, share-rate, caption/hashtag numbers |
 | 16 | [**FFmpeg Recipes**](docs/16-ffmpeg-recipes.md) | Copy-paste cookbook: probe/trim/concat/crop/xfade/loudnorm/ducking + error diagnosis table |
 | 17 | [**Prompt Library**](docs/17-prompt-library.md) | 11 copy-paste templates, camera/lighting phrasing banks, per-model constraint tails, failure codes |
 | 18 | [**Retention Math**](docs/18-retention-math.md) | Metrics workbook: rate formulas, curve diagnosis, medians/Wilson intervals, prediction log, kill/iterate/sequel |
 | 19 | [**Audio & Platforms**](docs/19-audio-and-platforms.md) | LUFS, ducking, SFX timing, IG/TikTok/Shorts cheat sheets |
-| 20 | [**Copyright, Ethics & Accessibility**](docs/20-copyright-ethics-accessibility.md) | AI likeness, labelling, readable captions for everyone |
+| 20 | [**Copyright, Ethics & Accessibility**](docs/20-copyright-ethics-accessibility.md) | Music/likeness rights, fair use vs India §52, AI labelling law, WCAG captions/flashing/CVD |
 | 21 | [**Mobile, Before/After & Pipeline**](docs/21-mobile-before-after-pipeline.md) | CapCut/InShot translation, full 30s test pipeline |
 | 22 | [**Motion Easing**](docs/22-motion-easing.md) | Exact cubic-bezier curves, durations, overshoot & stagger numbers |
 | 23 | [**Edits App + Trends**](docs/23-edits-app-and-trends.md) | Edits app steps, trending audio/effects/transitions Jan 2027 |
@@ -164,6 +164,7 @@ The full staged curriculum and honest gap assessment live in [Guide 24](docs/24-
 | 48 | [**3D & Spatial Filmmaking**](docs/48-3d-and-spatial-filmmaking.md) | Pinhole/calibration, depth routes, tracking error thresholds, photogrammetry overlap, splats vs NeRF, LED volumes, mocap, volumetric, world models |
 | 49 | [**Production, Creative Direction & Accessibility**](docs/49-production-creative-accessibility.md) | Stripboards/call sheets/permits, 3-2-1 backup, picture lock/QA, broadcast vs social specs, colour scripting, captions/AD/CVD, licensing, AI disclosure |
 | 50 | [**Reference Analysis, Evaluation & Consolidation**](docs/50-reference-analysis-evaluation-consolidation.md) | 12-point deconstruction, ASL/palette/style cards, transformation protocol, 10 assignments, 100-point rubric with defect caps, hierarchy evidence gates |
+| 51 | [**Photorealistic Image-to-Video**](docs/51-photorealistic-image-to-video.md) | Still-as-contract, identity lock, motion restraint numbers, micro-behaviour, defect reject criteria, cost per accepted second |
 
 ---
 
@@ -179,8 +180,8 @@ The full staged curriculum and honest gap assessment live in [Guide 24](docs/24-
 | 6 | **Motion must ease.** | Linear glide | Reads as amateur |
 | 7 | **Stills before video** in AI generation. | Text-to-video direct | Face drift |
 | 8 | **One motion per AI clip** (+ one camera move). | Three actions at once | Melted hands, breathing walls |
-| 9 | **Text lives in the safe zone** (270px top, 340px bottom). | Text under platform UI | Unreadable when it matters |
-| 10 | **End where you began.** | Dead final 2 seconds | No loop, no rewatch boost |
+| 9 | **Text lives in the safe zone** (strict box: 269px top, 672px bottom, 65px sides). | Text under platform UI | Unreadable when it matters |
+| 10 | [**Highlight Extraction**](docs/10-highlight-extraction.md) | Scene/audio/transcript scoring, merge+NMS mechanics, face-tracked 9:16 reframe, calibration |
 
 ## 🌳 Decision tree — which technique when
 
@@ -249,7 +250,7 @@ All techniques are described in our own words. Check each project's license befo
 
 ## 🔢 Numbers, sources, verification
 
-Platform numbers (safe zones 270/340px, -14 LUFS Reels/Shorts, -16 LUFS TikTok, caption limits) are **creator consensus, last verified: January 2027** against platform UI and editor-community measurements. Platforms change UI roughly quarterly — re-verify safe zones in-app before a big campaign. Retention/share benchmarks are labelled with sample context in [Guide 15](docs/15-data-benchmarks.md); treat them as directional, not guarantees.
+Platform numbers (safe-zone strict box 269/672/65px, -14 LUFS single master; TikTok loudness measurements disagree, see guide 42; caption limits) are **creator consensus, last verified: January 2027** against platform UI and editor-community measurements. Platforms change UI roughly quarterly — re-verify safe zones in-app before a big campaign. Retention/share benchmarks are labelled with sample context in [Guide 15](docs/15-data-benchmarks.md); treat them as directional, not guarantees.
 
 ## ⚖️ Disclaimer
 
