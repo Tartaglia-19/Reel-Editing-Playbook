@@ -165,6 +165,7 @@ The full staged curriculum and honest gap assessment live in [Guide 24](docs/24-
 | 49 | [**Production, Creative Direction & Accessibility**](docs/49-production-creative-accessibility.md) | Stripboards/call sheets/permits, 3-2-1 backup, picture lock/QA, broadcast vs social specs, colour scripting, captions/AD/CVD, licensing, AI disclosure |
 | 50 | [**Reference Analysis, Evaluation & Consolidation**](docs/50-reference-analysis-evaluation-consolidation.md) | 12-point deconstruction, ASL/palette/style cards, transformation protocol, 10 assignments, 100-point rubric with defect caps, hierarchy evidence gates |
 | 51 | [**Photorealistic Image-to-Video**](docs/51-photorealistic-image-to-video.md) | Still-as-contract, identity lock, motion restraint numbers, micro-behaviour, defect reject criteria, cost per accepted second |
+| 52 | [**Stage 8 Assignment Log**](docs/52-stage8-assignment-log.md) | Six scored practical drills on synthetic media (lighting ratios, five-shot, zoom seam, match cuts, grade x3, beat montage), measured failures, honest 52-64 scores, next drills |
 
 ---
 
