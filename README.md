@@ -136,10 +136,10 @@ The full staged curriculum and honest gap assessment live in [Guide 24](docs/24-
 | 20 | [**Copyright, Ethics & Accessibility**](docs/20-copyright-ethics-accessibility.md) | Music/likeness rights, fair use vs India §52, AI labelling law, WCAG captions/flashing/CVD |
 | 21 | [**Mobile, Before/After & Pipeline**](docs/21-mobile-before-after-pipeline.md) | CapCut/InShot translation, full 30s test pipeline |
 | 22 | [**Motion Easing**](docs/22-motion-easing.md) | Exact cubic-bezier curves, durations, overshoot & stagger numbers |
-| 23 | [**Edits App + Trends**](docs/23-edits-app-and-trends.md) | Edits app steps, trending audio/effects/transitions Jan 2027 |
+| 23 | [**Edits App + Trends**](docs/23-edits-app-and-trends.md) | Edits app steps (bilingual captions, Mac app, 4K60 HDR), trend-verification method — no unverified trend lists |
 | 24 | [**Visual Mastery Curriculum**](docs/24-visual-mastery-curriculum.md) | 17-part filmmaking curriculum, honest gap assessment, staged module plan |
 | 25 | [**Photography & Optics**](docs/25-photography-and-optics.md) | Exposure stops, focal length, crop factor, depth of field, diffraction, 180° shutter |
-| 26 | [**Free Local Production Tools**](docs/26-free-local-production-tools.md) | CPU-verified Blender/rembg/depth/whisper/Piper stack, honest GPU limits |
+| 26 | [**Free Local Production Tools**](docs/26-free-local-production-tools.md) | Free local stack with licence traps: rembg default model, Piper GPL/voices, Demucs weights, depth licences, CPU limits |
 | 27 | [**Lighting Science**](docs/27-lighting-science.md) | Ratios, inverse-square falloff, softness, patterns, colour temperature, CRI/TLCI |
 | 28 | [**Series Production**](docs/28-series-production.md) | Show bible, season arc, cliffhanger chain, voice lock, AI series pipeline, quality gates |
 | 29 | [**Hashtags and Caption SEO**](docs/29-hashtags-and-caption-seo.md) | 5-tag cap, niche vs generic, caption keywords, sends per reach, per-format recipes |
