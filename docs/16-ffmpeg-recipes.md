@@ -147,7 +147,7 @@ offset=<target_offset>:linear=true" -ar 48000 -c:v copy -c:a aac -b:a 192k out.m
 ```
 
 - Pass 1 measures and prints JSON to stderr; copy `input_i/input_tp/input_lra/ input_thresh/target_offset` into pass 2's `measured_*/offset` (keep minus signs).
-- `I` = integrated target LUFS (−14 reels/shorts, −16 TikTok, guide 19; filter range −70…−5, default −24), `TP` = true-peak ceiling dBTP (range −9…0), `LRA` = loudness-range target (1…50). `linear=true` = one constant gain, dynamics intact.
+- `I` = integrated target LUFS (−14 single social master; TikTok measured zone −14 to −16, guide 19; filter range −70…−5, default −24), `TP` = true-peak ceiling dBTP (range −9…0), `LRA` = loudness-range target (1…50). `linear=true` = one constant gain, dynamics intact.
 - Gotchas: if the needed gain would breach `TP`, or `measured_LRA > LRA`, it **silently falls back to dynamic** (compressing) mode — check `normalization_type` by adding `print_format=json` to pass 2. Dynamic mode upsamples internally, so set `-ar 48000` explicitly or output sample rate surprises you. Re-measure the output; within ±0.5 LU of target is a pass. Never loudnorm twice in a chain.
 
 ## 11. Ducking music under voice (sidechaincompress)

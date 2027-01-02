@@ -33,16 +33,15 @@ Consequences:
 
 ## 2. Evidence from one real account's top posts
 
-A small relatable-Reels account (~1,100 followers, ~31 lakh views in 30
-days, 98%+ non-followers), checked December 2026 – January 2027:
+A small relatable-Reels account (about a thousand followers, tens of millions of views in 30 days, almost all non-followers), checked December 2026 – January 2027. Titles/numbers rounded and genericised:
 
 | Reel | Views | Shares | Hashtags used |
 |---|---|---|---|
-| "mai toh nikal liya" (bro meme) | ~24.7 lakh | ~1.19 lakh | **Zero** |
-| "Jevlis ka" (trend clip) | ~7.28 lakh | ~7,600 | Only trend names: show + people |
-| Office-dog "puch mat, bas jaana padta hai" | ~5.66 lakh | ~41,400 | Niche identity tags: corporate/office/9-to-5 type |
-| "hu matmaila main" (mountain mood) | ~50,000 | ~200+ in 24h | Place tags only (river + town names) |
-| New Year "with all my blessings" | ~20,600 and rising | — | Occasion tags: entering-2027 / new-year type |
+| Relatable bro meme | ~2.5 million | ~120k | **Zero** |
+| Trend clip | ~730k | ~7,600 | Only trend names: show + people |
+| Office-dog relatable reel | ~570k | ~41,400 | Niche identity tags: corporate/office/9-to-5 type |
+| Mountain mood reel | ~50,000 | ~200+ in 24h | Place tags only (river + town names) |
+| New Year blessings reel | ~20,600 and rising | — | Occasion tags: entering-2027 / new-year type |
 | Keyword-stuffed caption, 17-tag generic list | ~6,400 | — | #explorepage #fyp pile |
 | Generic pile (#instagram #explore #reels #fyp #music) | ~6,100 | — | All generic |
 

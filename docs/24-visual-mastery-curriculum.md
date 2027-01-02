@@ -88,7 +88,7 @@ Rating: **Known** = documented + tested with verified result, scope named · **T
 | 11 Genres | Theory | 24-genre matrix documented (45/46); only ~3 formats practised |
 | 12 Overlooked disciplines | Theory | Optics/imaging/spatial/production documented (47–49); calibration/tracking/photogrammetry untested |
 | 13 Reference analysis | Known (reels) | Frame-by-frame deconstruction tested; full film-scene/commercial deconstruction to pass standard pending (50) |
-| 14 Practical training | Partial — main gap | 10 assignments + rubric defined (50); baseline scores and assignment log still empty |
+| 14 Practical training | Partial — main gap | 10 assignments + rubric defined (50); six scored drills logged in guide 52 (52–64/100); remaining assignments pending |
 | 15 Research management | Known | Source/confidence labelling running across the playbook; consolidation ongoing |
 | 16 Self-improvement | Known (process) | Study loops running and publishing; hierarchy levels not yet assigned per skill |
 | 17 Operating principles | Known | Audit-first, exact-approval, verify-on-final-file enforced after failures |

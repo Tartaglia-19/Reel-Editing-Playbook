@@ -1,6 +1,6 @@
 # Reference Analysis, Practical Evaluation & Consolidation
 
-**Date:** January 2027 · **Scope:** curriculum Parts 13–17 (Stages 8–9). This guide is the system that turns the other 49 from reading into tested skill.
+**Date:** January 2027 · **Scope:** curriculum Parts 13–17 (Stages 8–9). This guide is the system that turns the other 51 from reading into tested skill.
 **Evidence labels:** `[ESTABLISHED]` research/method/law · `[PRACTICE]` professional/educational consensus · `[HEURISTIC]` proposed training threshold in this playbook — test against your own work · `[UNVERIFIED]` do not teach as fact.
 **Confidence:** Knows — blueprint, rubric, hierarchy below. Can execute — style cards, shot logs, scored assignments. Tested — only when assignments are produced and independently scored; reading this guide changes nothing by itself.
 

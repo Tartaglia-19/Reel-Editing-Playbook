@@ -105,6 +105,7 @@
 | Post-production bulk: editing theory, VFX/compositing, motion graphics, sound | 31–34 | Theory documented, assignments pending |
 | Series & publishing: show bible, voice lock, platforms, copyright/ethics/accessibility | 19, 20, 28 | Applied to a live series |
 | Colour, cinematic shots, easing, cheat sheet, teaching your AI | 04, 07, 11, 14 | Mixed theory and practice |
+| Optics/imaging, 3D/spatial, production/accessibility, reference analysis, photorealistic image-to-video, assignment log | 47–52 | Theory documented; guide 52 logs scored drills |
 
 The full staged curriculum and honest gap assessment live in [Guide 24](docs/24-visual-mastery-curriculum.md). New guides are added as stages are studied in bulk; existing guides are re-verified when platform rules change.
 
@@ -123,7 +124,7 @@ The full staged curriculum and honest gap assessment live in [Guide 24](docs/24-
 | 07 | [**Cinematic Shots**](docs/07-cinematic-shots.md) | Full shot ladder, angle magnitudes, lens/aperture framing decisions, 9:16 translation, shot-spec line |
 | 08 | [**3D & Parallax Edits**](docs/08-3d-parallax.md) | Parallax maths, depth-map licences, homography cards, failure/fix table, camera presets |
 | 09 | [**Frame Generation & Upscaling**](docs/09-frame-generation-upscaling.md) | RIFE/FILM, Real-ESRGAN/SeedVR2, face restore, artefact taxonomy, licences, VMAF limits |
-| 10 | [**Highlight Extraction**](docs/10-highlight-extraction.md) | Scene/audio/transcript scoring, merge+NMS mechanics, face-tracked 9:16 reframe, calibration |
+| 10 | **End where you began.** Loop the ending into the opening frame. | Hard stop / black frame | No rewatch, weaker retention |
 | 11 | [**Cheat Sheet**](docs/11-cheat-sheet.md) | Dense pre-flight tables: hook/edit/captions/sound/colour/export/QC, decision shortcuts, 60-min budget |
 | 12 | [**AI Content Director**](docs/12-ai-content-director.md) | Official platform signals, 100-point hook rubric, retention-curve diagnosis, myth rejection |
 | 13 | [**How the Human Brain Watches**](docs/13-human-brain.md) | Prediction, curiosity evidence, dopamine corrected, working memory, Zeigarnik meta-analysis |

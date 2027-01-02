@@ -65,7 +65,7 @@ Dense on purpose: scan top to bottom, tick as you go. Every number names its dee
 | Check | Standard | Guide |
 |---|---|---|
 | Loudness (single master) | −14 LUFS integrated, ≤−1 dBTP — safest cross-platform master, **not** an official Instagram/TikTok spec | [42](42-colour-sound-platforms.md), [02](02-quality-pipeline.md) |
-| Per-platform table | Reels/Shorts −14 LUFS; TikTok −16 LUFS in guide 19 — but guide 42 says TikTok measurements disagree; see flag below | [19](19-audio-and-platforms.md), [16](16-ffmpeg-recipes.md) |
+| Per-platform table | Reels/Shorts −14 LUFS; TikTok effective zone −14 to −16 LUFS (guide 19, measured/vendor — no official spec; guide 42 flags disagreement) | [19](19-audio-and-platforms.md), [16](16-ffmpeg-recipes.md) |
 | Method | Two-pass `loudnorm` (measure → apply, `linear=true`); re-measure output, ±0.5 LU = pass; never by ear | [16](16-ffmpeg-recipes.md), [19](19-audio-and-platforms.md) |
 | Ducking | Music drops 12–15 dB under dialogue (12 calm / 15 dense); attack 5 ms, release 300 ms; duck **before** loudnorm | [19](19-audio-and-platforms.md), [16](16-ffmpeg-recipes.md) |
 | SFX level | −18 to −24 dB relative to voice; one SFX family per video | [19](19-audio-and-platforms.md) |
@@ -91,7 +91,7 @@ Dense on purpose: scan top to bottom, tick as you go. Every number names its dee
 | Check | Standard | Guide |
 |---|---|---|
 | Master | 1080×1920, 30 fps, H.264 `libx264`, CRF 17 (range 16–18), preset slow, `yuv420p`, `+faststart`; AAC 192k/48 kHz | [16](16-ffmpeg-recipes.md), [02](02-quality-pipeline.md) |
-| Expected bitrate | CRF 17 slow ≈ 8–15 Mbps busy footage; bitrate-capped editors: ~10–20 Mbps VBR practitioner start for Instagram (not a Meta spec) | [02](02-quality-pipeline.md), [42](42-colour-sound-platforms.md) |
+| Expected bitrate | CRF 17 bitrate is content-dependent, not a fixed Mbps (guide 02) — measure your export; bitrate-capped editors: ~10–20 Mbps VBR practitioner start for Instagram (not a Meta spec) | [02](02-quality-pipeline.md), [42](42-colour-sound-platforms.md) |
 | Mobile export | 1080×1920, 30 fps, highest bitrate, HDR off for SDR platforms; disable AI enhancement if it oversharpens | [21](21-mobile-before-after-pipeline.md) |
 | Edits app export | 2K 30 fps SDR enough for most reels; 4K only if source is 4K and detailed; no watermark | [23](23-edits-app-and-trends.md) |
 | HDR | Only if captured/graded HDR + documented platform path + SDR version checked; default = deliberate SDR Rec.709 | [42](42-colour-sound-platforms.md) |

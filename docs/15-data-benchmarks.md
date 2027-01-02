@@ -3,13 +3,13 @@
 > ⚠️ Source status per line: **[study]** = large-sample creator study as reported by its publisher (Virlo 264,108-reel analysis, Dec 2026; 1,000-reel retention sample as reported in creator-press coverage, Dec 2026 — primary datasets not independently re-audited here). **[consensus]** = practitioner consensus, unverified. **[platform]** = platform-published. Treat every number as directional until you measure your own account (guide 18).
 - Sends/reach 1-2% strong, 3%+ viral territory [consensus]
 - Retention: strong reels hold ~54% at 3s, failed ~28% [study, as reported]
-- Captions 1-40 chars perform ~1.31x; hashtags 3-5 optimal, 6-10 drops to ~0.81x [study, as reported]
+- Captions 1-40 chars perform ~1.31x; hashtags 3-5 optimal [study, as reported] (the study-era 6-10 comparison is moot since the 5-hashtag hard cap of 18 Dec 2025 — guide 29; re-verified 2027-01-02)
 - Hook styles: comparison 19.0% strong-hit, mystery 18.7%, POV 18.1%, bold claim 11.7% [study, as reported]
 - Formats: skits ~1.69x, split-screen ~1.19x, faceless ~0.98x, talking head ~0.75x [study, as reported]
 - Small accounts: median ~2,350 views, 19.6% over 10k, 4.9% over 100k [study, as reported]
 - India prime window commonly 19:00-22:00 IST weekdays; test your own audience [consensus]
 - Safe zones 1080x1920: strict cross-platform box — top 269px, bottom 672px, sides 65px free (text inside y 269-1248) [official Meta Reels ad guidance via guide 46; older 270/340px rule superseded 2027-01-02, it ignored the caption/CTA stack]
-- Loudness -14 LUFS integrated, true peak -1 dBTP [platform loudness target]
+- Loudness -14 LUFS integrated, true peak -1 dBTP [consensus single master; YouTube measured reference, no official IG/TikTok spec — guide 19]
 
 ---
 

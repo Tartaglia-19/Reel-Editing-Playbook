@@ -266,8 +266,8 @@ are replaceable; the bible is not.
   faceless shadow twin, same town locations, one narrator voice, signature
   music, trend-locked captions. Changing any of these restarts the audience.
 - **Production:** script from bible → voice → keyframes → AI motion shot by
-  shot (no Blender, owner instruction) → three-pass edit → continuity pass
-  → publish 8 AM IST → log metrics → update bible same day.
+  shot → three-pass edit → continuity pass
+  → publish on a fixed daily slot → log metrics → update bible same day.
 - **Finale + renewal:** Day 7 answers the season question and plants the
   next rule, chosen from comments — audience co-owns season 2.
 

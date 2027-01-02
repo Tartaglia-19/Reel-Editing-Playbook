@@ -53,7 +53,7 @@ Static type rules live in `46-social-formats-typography-marketing.md`; caption t
 
 ## Safe areas and lower thirds
 - Broadcast: action safe 93%, title safe 90% (legacy title 80% still used by some stations). At 1920x1080, title margins are about 96 px sides, 54 px top/bottom. **[Established]** SMPTE/EBU practice.
-- Vertical 1080x1920, intersection of Reels/TikTok/Shorts chrome: top 288 px, bottom 672 px (keep text above y=1248), left 120 px, right 192 px (300 px lower-right for action buttons); clear box about 768x960 px. **[Practitioner]** Platform chrome changes; re-verify against a current screenshot before a campaign, do not trust this number blindly.
+- Vertical 1080x1920: design to the strict cross-platform box (guide 05/11/46) — top 269 px, bottom 672 px (keep text above y=1248), sides 65 px; keep clear of the right button rail (x ≳ 850 lower-right). **[Practitioner]** Platform chrome changes; re-verify against a current screenshot before a campaign, do not trust this number blindly.
 - Lower third: role line 45-60% of name size, backing plate for contrast, inside title-safe, baseline 80-85% down frame in 16:9, identical position on every appearance. Stagger bar, name, role 3-6 frames apart. At 30 fps: enter 12-18 frames, hold 90-150 frames (read it aloud twice), exit 8-12 frames. Motion only at the ends; a lower third that drifts while being read is a defect.
 - Animate into the safe area, not through it: an element that overshoots into platform chrome and settles back still flashes under buttons. Budget overshoot distance inside the clear box.
 
