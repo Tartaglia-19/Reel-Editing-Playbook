@@ -119,7 +119,7 @@ The full staged curriculum and honest gap assessment live in [Guide 24](docs/24-
 | 03 | [**Transitions & Effects**](docs/03-transitions-and-effects.md) | Frame counts at 24/25/30fps, helps-vs-harms decision table, FFmpeg/Edits recipes, flash safety |
 | 04 | [**Colour Grading**](docs/04-colour-grading.md) | Practical quick reference: 10 emotion→look FFmpeg recipes, LUT strength, halation, skin protection, phone proofing |
 | 05 | [**Captions**](docs/05-captions.md) | Practical caption system: word timing, CPS maths, full ASS karaoke spec, safe box, contrast, QA |
-| 06 | [**AI Video Generation**](docs/06-ai-video-generation.md) | Character consistency without face drift |
+| 06 | [**AI Video Generation**](docs/06-ai-video-generation.md) | T2V/I2V/V2V mode selection, stills-first pipeline, drift repair, cost per accepted second |
 | 07 | [**Cinematic Shots**](docs/07-cinematic-shots.md) | Full shot ladder, angle magnitudes, lens/aperture framing decisions, 9:16 translation, shot-spec line |
 | 08 | [**3D & Parallax Edits**](docs/08-3d-parallax.md) | Parallax maths, depth-map licences, homography cards, failure/fix table, camera presets |
 | 09 | [**Frame Generation & Upscaling**](docs/09-frame-generation-upscaling.md) | RIFE/FILM, Real-ESRGAN/SeedVR2, face restore, artefact taxonomy, licences, VMAF limits |
@@ -148,12 +148,12 @@ The full staged curriculum and honest gap assessment live in [Guide 24](docs/24-
 | 32 | [**VFX and Compositing**](docs/32-vfx-and-compositing.md) | Linear workflow, keying/despill, roto, tracking, clean plates, CG integration, AOVs |
 | 33 | [**Motion Graphics and Animation**](docs/33-motion-graphics-and-animation.md) | 12 principles with numbers, kinetic type, safe areas, charts, graph editor, shutter |
 | 34 | [**Sound Editing**](docs/34-sound-editing.md) | Dialogue, EQ/compression numbers, Foley/ambience, loudness, true peak, reverb |
-| 35 | [**AI Video Models — Verified**](docs/35-ai-video-models-verified.md) | Veo/Omni, Runway, Kling, Seedance, MiniMax, Luma, Pika matrix; Sora discontinued |
+| 35 | [**AI Video Models — Verified**](docs/35-ai-video-models-verified.md) | Veo/Omni, Kling 4.5, Seedance, Muse Video 2, Wan, PixVerse, Runway matrix; pricing, India, disclosure |
 | 36 | [**AI Image Models — Verified**](docs/36-ai-image-models-verified.md) | Nano Banana 3, Midjourney V9, FLUX 3.1, GPT Image 2.6, Ideogram, Recraft, SD 3.5 |
 | 37 | [**AI Consistency Systems**](docs/37-ai-consistency-systems.md) | Character bible, LoRA training numbers, adapters, ControlNet, defect repair, QC |
 | 38 | [**AI Prompting & Production**](docs/38-ai-prompting-and-production.md) | Per-model prompting, V2V/inpaint/extend, cost per accepted second, disclosure, open-source limits |
 | 39 | [**Colour Science**](docs/39-colour-science.md) | Primaries/white/transfer, gamuts, gamma, PQ/HLG/HDR metadata, log grey values, LUTs, ACES/RCM, scopes |
-| 40 | [**Colour Grading Workflow**](docs/40-colour-grading-workflow.md) | Correction before look, hero shot matching, secondaries, skin line, print emulation, halation/grain, FFmpeg grades |
+| 40 | [**Colour Grading Workflow**](docs/40-colour-grading-workflow.md) | Node order, correction before look, hero matching, skin across complexions, print emulation, HDR trim QC |
 | 41 | [**Sound Design & Scoring**](docs/41-sound-design-and-scoring.md) | Motifs, silence, tension, psychoacoustics, Atmos/binaural, lip-sync tolerance, scoring, ducking, stems |
 | 42 | [**Colour + Sound on Platforms**](docs/42-colour-sound-platforms.md) | Compression/banding, HDR per platform, phone displays, WCAG/CVD captions, colour psychology evidence, Edits app |
 | 43 | [**Narrative Structure & Storytelling**](docs/43-narrative-structure.md) | Five structure models with beat %, Want/Need arc, suspense vs surprise, curiosity/transportation evidence, six emotional arcs |
